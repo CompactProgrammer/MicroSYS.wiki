@@ -1,1 +1,0 @@
-This is a list of filesystems supported by MicroSYS.
