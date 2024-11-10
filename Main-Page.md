@@ -19,6 +19,7 @@ This wiki provides information about the MicroSYS operating system.
 * SYSFS
 
 ### Kernel Modules
-* Video Modules
 * Disk Modules
+* Filesystem Modules
 * Misc. Modules
+* Video Modules
