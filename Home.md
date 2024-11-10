@@ -9,7 +9,7 @@ This wiki provides information about the MicroSYS operating system.
 * Data Structures
 
 ### MicroSYS Kernel
-* About MicroSYS Functions
+* [About MicroSYS Functions](https://github.com/CompactProgrammer/MicroSYS/wiki/About-MicroSYS-Functions)
 * APP File Layout
 * Boot Process
 * CONFIG.SYS
