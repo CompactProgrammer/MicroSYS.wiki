@@ -11,12 +11,14 @@ This wiki provides information about the MicroSYS operating system.
 ### MicroSYS Kernel
 * About MicroSYS Functions
 * APP File Layout
+* Boot Process
 * CONFIG.SYS
 * Critical Error Handler
-* Ignore CONFIG.SYS
-* Kernel Modules
 * Memory Map
 * Program Startup & Exit
 * SYSFS
 
-# 
+### Kernel Modules
+* Video Modules
+* Disk Modules
+* Misc. Modules
