@@ -1,12 +1,14 @@
-### Welcome to the MicroSYS Wiki
+# Welcome to the MicroSYS Wiki
 This wiki provides information about the MicroSYS operating system.
 
-# Indexes
+# Pages
+
+### Indexes
 * API Index
 * Combined API Services
 * Data Structures
 
-# MicroSYS Kernel
+### MicroSYS Kernel
 * About MicroSYS Functions
 * APP File Layout
 * CONFIG.SYS
