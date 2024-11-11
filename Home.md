@@ -14,7 +14,7 @@ This wiki provides information about the MicroSYS operating system.
 * Boot Process
 * CONFIG.SYS
 * Critical Error Handler
-* [https://github.com/CompactProgrammer/MicroSYS/wiki/Memory-Map](Memory Map)
+* [Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/Memory-Map)
 * Program Startup & Exit
 * SYSFS
 
