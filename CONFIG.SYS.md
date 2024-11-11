@@ -17,7 +17,7 @@ When MicroSYS starts up, it will stay at the 'Starting MicroSYS...' screen for a
 When MicroSYS starts up, it will stay at the 'Starting MicroSYS...' screen for a couple seconds. Press 'S' and you will be prompted whether to execute every command in the file.
 
 ## Example CONFIG.SYS File
-COUNTRY=USA
-SHELL=COMMAND.APP
-MODULE=F0:\MODULEPATH\MODULE.MOD
-MODULE?=F0:\OPTIONAL\MODULE.MOD
+COUNTRY=USA  
+SHELL=COMMAND.APP  
+MODULE=F0:\MODULEPATH\MODULE.MOD  
+MODULE?=F0:\OPTIONAL\MODULE.MOD  
