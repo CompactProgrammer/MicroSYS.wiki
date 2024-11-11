@@ -9,7 +9,6 @@ This wiki provides information about the MicroSYS operating system.
 * Data Structures
 
 ### MicroSYS Kernel
-* [About MicroSYS Functions](https://github.com/CompactProgrammer/MicroSYS/wiki/About-MicroSYS-Functions)
 * APP File Layout
 * [Boot Process](https://github.com/CompactProgrammer/MicroSYS/wiki/Boot-Process)
 * [CONFIG.SYS](https://github.com/CompactProgrammer/MicroSYS/wiki/CONFIG.SYS/_edit)
@@ -20,6 +19,7 @@ This wiki provides information about the MicroSYS operating system.
 * SYSFS
 
 ### Kernel Modules
+* [Calling Module Functions](https://github.com/CompactProgrammer/MicroSYS/wiki/Calling-Module-Functions)
 * Disk Modules
 * Filesystem Modules
 * Loading & Initializing Modules
