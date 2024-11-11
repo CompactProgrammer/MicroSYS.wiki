@@ -20,5 +20,5 @@ When MicroSYS starts up, it will stay at the 'Starting MicroSYS...' screen for a
 ## Example CONFIG.SYS File
 COUNTRY=USA  
 SHELL=COMMAND.APP  
-MODULE=F0:\MODULEPATH\MODULE.MOD  
-MODULE?=F0:\OPTIONAL\MODULE.MOD  
+MODULE=MODULE.MOD  
+MODULE?=OPTIONAL.MOD  
