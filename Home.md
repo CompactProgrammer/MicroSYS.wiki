@@ -13,7 +13,7 @@ This wiki provides information about the MicroSYS operating system.
 * [Boot Process](https://github.com/CompactProgrammer/MicroSYS/wiki/Boot-Process)
 * [CONFIG.SYS](https://github.com/CompactProgrammer/MicroSYS/wiki/CONFIG.SYS/_edit)
 * Critical Error Handler
-* Internal Modules
+* [Internal Modules](https://github.com/CompactProgrammer/MicroSYS/wiki/Internal-Modules)
 * [Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/Memory-Map)
 * Program Startup & Exit
 * SYSFS
