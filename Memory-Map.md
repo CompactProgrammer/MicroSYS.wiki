@@ -1,5 +1,5 @@
 **Address - Size - Contains**  
-0x00000 - 4KB - IVT/BIOS/unused  
+0x00000 - 4KB - IVT/BIOS/MicroSYS data area  
 0x01000 - 24KB - Kernel  
 0x07000 - 3KB - System buffer  
 0x07c00 - 1KB - Bootloader  
