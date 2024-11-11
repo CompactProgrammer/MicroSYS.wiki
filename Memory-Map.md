@@ -1,4 +1,4 @@
-Address | Size  Contains  
+Address | Size | Contains  
 0x00000 | 4KB  | IVT/BIOS/unused  
 0x01000 | 24KB | Kernel  
 0x07000 | 3KB  | System buffer  
