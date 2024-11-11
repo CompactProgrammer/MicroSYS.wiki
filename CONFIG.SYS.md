@@ -2,6 +2,7 @@ When MicroSYS starts up, it looks in the root folder of the boot disk for a file
 
 ## Commands
 **COMMAND - Function**  
+BOOTPARAMS - Specify boot options  
 COUNTRY - Set the country  
 MODULE - Load module  
 SHELL - Shell to execute  
