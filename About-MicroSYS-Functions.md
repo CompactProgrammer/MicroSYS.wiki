@@ -1,6 +1,6 @@
 The MicroSYS functions are a set of services available to any program capable of pushing to the stack and invoking software interrupts.
 
-# To access MicroSYS functions
+## To access MicroSYS functions
 * Put a kernel module ID in the AH register
 * Put a module function in the AL register
 * Push values to the stack and/or load registers as described in the function summary
