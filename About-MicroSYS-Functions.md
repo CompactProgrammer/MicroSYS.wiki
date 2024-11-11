@@ -1,4 +1,4 @@
-The MicroSYS functions are a set of services available to any program capable of pushing to the stack and invoking software interrupts.
+The MicroSYS functions are a set of services available to any program capable of pushing to the stack, writing to registers, and invoking software interrupts.
 
 ## To access MicroSYS functions
 * Put a kernel module ID in the AH register
