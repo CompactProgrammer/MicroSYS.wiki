@@ -4,7 +4,14 @@ When MicroSYS starts up, it looks in the root folder of the boot disk for a file
 **COMMAND - Function**  
 COUNTRY - Set the country  
 MODULE - Load module  
-SHELL - Shell to execute
+SHELL - Shell to execute  
+
+## Special Characters
+? - Place a question mark in a command (example: COUNTRY?=USA) to prompt the use whether to execute that command  
+; - A semicolon at the start of a line indicates a comment.
 
 ## Ignoring CONFIG.SYS
 When MicroSYS starts up, it will stay at the 'Starting MicroSYS...' screen for a couple seconds. Press 'C' and the 'Ignoring CONFIG.SYS' message will appear. CONFIG.SYS will be ignored and configuration variables will be set to default values.
+
+## Stepping Through CONFIG.SYS
+When MicroSYS starts up, it will stay at the 'Starting MicroSYS...' screen for a couple seconds. Press 'S' and you will be prompted whether to execute every command in the file.
