@@ -21,5 +21,6 @@ This wiki provides information about the MicroSYS operating system.
 ### Kernel Modules
 * Disk Modules
 * Filesystem Modules
+* Initializing Modules
 * Misc. Modules
 * Video Modules
