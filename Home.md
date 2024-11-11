@@ -12,7 +12,7 @@ This wiki provides information about the MicroSYS operating system.
 * [About MicroSYS Functions](https://github.com/CompactProgrammer/MicroSYS/wiki/About-MicroSYS-Functions)
 * APP File Layout
 * Boot Process
-* CONFIG.SYS
+* [CONFIG.SYS](https://github.com/CompactProgrammer/MicroSYS/wiki/CONFIG.SYS/_edit)
 * Critical Error Handler
 * [Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/Memory-Map)
 * Program Startup & Exit
