@@ -23,4 +23,5 @@ This wiki provides information about the MicroSYS operating system.
 * Filesystem Modules
 * Loading & Initializing Modules
 * Misc. Modules
+* Module Header Layout
 * Video Modules
