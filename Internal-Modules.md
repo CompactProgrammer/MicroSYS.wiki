@@ -2,5 +2,5 @@ The MicroSYS kernel comes with some internal modules that are included alongside
 
 
 Memory Management (module name: MEM_MANAGE)  
-EGA Text Mode (module name: EGA_TEXT)
-Keyboard (module name: KEYBOARD)
+EGA Text Mode (module name: EGA_TEXT)  
+Keyboard (module name: KEYBOARD)  
