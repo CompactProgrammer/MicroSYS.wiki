@@ -7,3 +7,5 @@
 0x0a000 - 24KB - Kernel modules  
 0x10000 - 576K - Program area  
 0xa0000 - 384K - Video memory/BIOS  
+
+## Kernel Map ##
