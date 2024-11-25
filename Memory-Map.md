@@ -1,3 +1,4 @@
+## Main Map
 **Address - Size - Contains**  
 0x00000 - 4KB - IVT/BIOS/MicroSYS data area  
 0x01000 - 24KB - Kernel  
@@ -8,4 +9,4 @@
 0x10000 - 576K - Program area  
 0xa0000 - 384K - Video memory/BIOS  
 
-## Kernel Map ##
+## Kernel Map
