@@ -16,6 +16,7 @@ This wiki provides information about the MicroSYS operating system.
 * CONFIG.SYS  
 * Critical Error Handler  
 * Kernel Extensions  
+* Memory Map  
 * Program Start & Exit  
 * SYSFS  
 
