@@ -10,7 +10,7 @@
 0xa0000 - 384K - Video memory/BIOS  
 
 ## Kernel Map
-0x1000 - 8KB - Kernel code
-0x3000 - 4KB - Loaded module table
-0x4000 - 4KB - Reserved
-0x5000 - 8KB - Kernel buffer
+0x1000 - 8KB - Kernel code  
+0x3000 - 4KB - Loaded module table  
+0x4000 - 4KB - Reserved  
+0x5000 - 8KB - Kernel buffer  
