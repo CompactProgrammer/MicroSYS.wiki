@@ -6,7 +6,8 @@ This wiki provides information about the MicroSYS operating system.
 ### Indexes
 * API Index
 * Combined API Services
-* Data Structures
+* Data Structures  
+* MicroSYS Function Index
 
 ### MicroSYS Kernel
 * About MicroSYS Functions 
