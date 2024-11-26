@@ -7,7 +7,7 @@ This wiki provides information about the MicroSYS operating system.
 * API Index
 * Combined API Services
 * Data Structures  
-* MicroSYS Function Index
+* [MicroSYS Function Index](https://github.com/CompactProgrammer/MicroSYS/wiki/MicroSYS-Function-Index)
 
 ### MicroSYS Kernel
 * About MicroSYS Functions 
