@@ -9,18 +9,18 @@ This wiki provides information about the MicroSYS operating system.
 * Data Structures
 
 ### MicroSYS Kernel
-* About MicroSYS Functions  
+* About MicroSYS Functions 
+* Accessing Files   
+* APP File Layout   
+* Boot Process  
 * CONFIG.SYS  
 * Critical Error Handler  
 * Kernel Extensions  
-* APP File Layout  
-* SYSFS  
-* Accessing Files  
 * Program Start & Exit  
-* Boot Process  
+* SYSFS  
 
 ### Kernel Extensions  
 * Clipboard  
+* Custom Extensions  
 * Filesystems  
 * Video Cards  
-* Custom Extensions
