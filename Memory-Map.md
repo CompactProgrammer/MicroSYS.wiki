@@ -13,5 +13,5 @@
 0x1000 - 8KB - Kernel code  
 0x3000 - 4KB - Loaded module table  
 0x4000 - 2KB - Internal modules code  
-0x4800 - 2KB - Reserved  
-0x5000 - 8KB - Kernel buffer  
+0x4800 - 4KB - Reserved  
+0x5800 - 6KB - Kernel buffer  
