@@ -1,5 +1,3 @@
- # Main Menu
-* [API Index](https://github.com/CompactProgrammer/MicroSYS/wiki/API-Index)
-* MicroSYS Data Structures
-* MicroSYS Service Index
-* Topics
+## Welcome to the MicroSYS Wiki!
+
+This wiki is a reference tool for programmers that includes facts, topics, data layouts, and more about MicroSYS.
