@@ -3,5 +3,42 @@ MicroSYS Interrupts
 ***
 
 0x00: Terminate  
-0x01: Keyboard Input  
-0x02: Display Character
+0x01: Device Input    
+0x02: No-wait Device Input
+0x03: Get/Set Input Device  
+0x04: Output Character  
+0x05: Get/Set Output Device  
+0x06: Output String  
+0x07: Get Input Device Status  
+0x08: Get/Set Default Disk  
+0x09: Set INT Vector  
+0x0a: Get/Set Date  
+0x0b: Get/Set Time  
+0x0c: Get MicroSYS Version  
+0x0d: Terminate Stay Resident  
+0x0e: Get Drive Information  
+0x0f: Get Boot Drive  
+0x10: Get Disk Free Space  
+0x11: Load Program  
+0x12: Execute Loaded Program  
+0x13: Get Error Info  
+0x14: Allocate Memory  
+0x15: Free Memory  
+0x16: Resize Memory Allocation  
+0x17: Get Exit Code
+0x18: Create File  
+0x19: Open File  
+0x1a: Close File  
+0x1b: Get/Set File Cursor  
+0x1c: Read File  
+0x1d: Write File  
+0x1e: Delete File  
+0x1f: Move File  
+0x20: Get/Set File Flags  
+0x21: Rename File  
+0x22: Get/Set File Time  
+0x23: Get/Set File Date  
+0x24: Lock/Unlock File  
+0x25: Commit File Data  
+0x26: Get File Entry  
+0x27: Append to File
