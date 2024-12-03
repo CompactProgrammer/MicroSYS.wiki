@@ -2,6 +2,7 @@ MicroSYS Interrupts
 
 ***
 
+## Functions
 0x00: Terminate  
 0x01: Device Input    
 0x02: No-wait Device Input
