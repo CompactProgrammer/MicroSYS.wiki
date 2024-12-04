@@ -8,8 +8,11 @@ A device driver begins with this structure and this data stays in memory after i
 `7      1    Number of devices`  
 `8      8    Device name`
 
-Device Type: The type of device this driver is for.
-`Byte Type`
+Device Type: The type of device this driver is for. Device types:  
+`Byte Type`  
+`0x00 Input device`  
+`0x01 Output device`  
+`0x02 Storage device`
 
 Pointer to main code: The pointer to the main driver code.
 
