@@ -1,0 +1,15 @@
+### Standard Device Requests
+0x00: Initialize device  
+0x01: Read from device  
+0x02: Output to device  
+0x03: Verify  
+0x04: Output with verify  
+0x05: Get device status  
+0x06: Open device  
+0x07: Close device
+
+### Storage Device Requests
+0x08: Check for removable media
+0x09: Read sectors
+0x0a: Write sectors
+0x0b: Verify sectors
