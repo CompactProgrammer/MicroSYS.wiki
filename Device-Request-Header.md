@@ -6,4 +6,6 @@
 `0x04 4    Reserved`  
 `0x08 ...  Request data`
 
-Command code: [Device Request](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Requests) number
+Length of header: The length of the request header.
+
+Command code: The [device request](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Requests) number.
