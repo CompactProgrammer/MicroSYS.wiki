@@ -8,4 +8,10 @@
 
 Length of header: The length of the request header.
 
+Length of data: The length of the request data.
+
 Command code: The [device request](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Requests) number.
+
+Error code: Filled by device driver before return.
+
+Request data: The data in the request.
