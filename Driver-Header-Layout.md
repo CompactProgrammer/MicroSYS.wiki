@@ -1,8 +1,20 @@
 A device driver begins with this structure and this data stays in memory after installation.
 
 `Offset Size Contents`  
-`0      1    Device Type`  
+`0      1    Device type`  
 `1      2    Pointer to main code`  
-`3      2    Relocatable segment`  
-`5      3    Reserved`  
+`3      2    Relocatable code segment`  
+`5      2    Relocatable data segment`  
+`7      1    Number of devices`  
 `8      8    Device name`
+
+Device Type: The type of device this driver is for.
+`Byte Type`
+
+Pointer to main code: The pointer to the main driver code.
+
+Relocatable code/data segment: Set both to 0, MicroSYS will set these segments.
+
+Number of devices: The number of devices that the driver supports.
+
+Device name: The name of the device, padded with spaces. Example: `"VGATEXT "`
