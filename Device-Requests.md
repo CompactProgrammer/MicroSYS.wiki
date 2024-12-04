@@ -9,7 +9,7 @@
 0x07: Close device
 
 ### Storage Device Requests
-0x08: Check for removable media
-0x09: Read sectors
-0x0a: Write sectors
+0x08: Check for removable media  
+0x09: Read sectors  
+0x0a: Write sectors  
 0x0b: Verify sectors
