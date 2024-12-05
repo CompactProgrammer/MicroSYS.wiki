@@ -8,7 +8,7 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 * New filesystem called SYSFS
 
 ## Minimum Requirements
-Processor: Intel 186 or compatible  
-Memory: 256K  
-Storage: 1.44M floppy drive  
-Video: EGA or compatible  
+* Processor: Intel 186 or compatible
+* Memory: 256K
+* Storage: 1.44M floppy drive
+* Video: EGA or compatible
