@@ -26,7 +26,7 @@ MicroSYS Interrupts
 0x14: Allocate Memory  
 0x15: Free Memory  
 0x16: Resize Memory Allocation  
-0x17: Get Exit Code
+0x17: Get Exit Code  
 0x18: Create File  
 0x19: Open File  
 0x1a: Close File  
