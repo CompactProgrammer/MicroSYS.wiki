@@ -7,4 +7,4 @@ Country Codes
 Country Info Block
 
 ## Miscellaneous Structures
-General Memory Map
+[General Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/General-Memory-Map)
