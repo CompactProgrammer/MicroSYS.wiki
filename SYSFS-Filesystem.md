@@ -13,7 +13,7 @@ The boot block is two sectors containing the volume information and boot code.
 `0x09    2       Sectors in volume`  
 `0x0b    2       Sectors per track`  
 `0x0d    2       Number of heads`  
-`0x0f    1       Sectors in root folder`  
+`0x0f    1       Sectors per folder`  
 `0x10    4       Volume ID`  
 `0x14    4       Reserved`  
 `0x18    8       Volume label`  
