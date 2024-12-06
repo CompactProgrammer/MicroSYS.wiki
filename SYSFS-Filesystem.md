@@ -24,8 +24,9 @@ The boot block is two sectors containing the volume information and boot code.
 `0xf4    1.44MB floppy`  
 `0xf7    720K floppy`  
 `0xf8    2.88MB floppy`
-# Root Directory
-## File Entry
+# Root Folder
+The root folder contains the entries for files and folders in the root of the disk.
+## Entry
 `Start   Size    Contents`  
 `0x00    11      Filename`  
 `0x0b    3       File extension`  
@@ -38,7 +39,7 @@ The boot block is two sectors containing the volume information and boot code.
 `0x18    2       First block of file`  
 `0x1a    2       Last block of file`  
 `0x1c    4       File size`  
-**Entry Flags**
+**Entry Flags**  
 `Bit Flag`  
 `0   Read-only`  
 `1   Hidden`  
