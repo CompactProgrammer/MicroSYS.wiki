@@ -12,7 +12,8 @@ Device Type: The type of device this driver is for. Device types:
 `Byte Type`  
 `0x00 Input device`  
 `0x01 Output device`  
-`0x02 Storage device`
+`0x02 Input/output device`  
+`0x03 Storage device`
 
 Pointer to main code: The pointer to the main driver code.
 
