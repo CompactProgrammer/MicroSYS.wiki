@@ -1,4 +1,2 @@
 ### SYSFS Structure
-`________________________________________`  
-`| Boot block | Root folder | Data area |`  
-`----------------------------------------`
+`| Boot block | Root folder | Data area |`
