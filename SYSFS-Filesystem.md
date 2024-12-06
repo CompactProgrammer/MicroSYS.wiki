@@ -17,7 +17,7 @@ The boot block is two sectors containing the volume information and boot code.
 `0x10    4       Volume ID`  
 `0x14    4       Reserved`  
 `0x18    8       Volume label`  
-### Disk Types
+** Disk Types **
 `Byte    Type`  
 `0x80    Hard disk drive`  
 `0xf2    1.2MB floppy`  
