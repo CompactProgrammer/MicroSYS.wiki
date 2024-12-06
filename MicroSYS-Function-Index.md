@@ -1,4 +1,7 @@
-MicroSYS Interrupts
+## MicroSYS Interrupts
+INT 0x30: MicroSYS functions  
+INT 0x31: Critical error handler  
+INT 0x3f: Multiplex (installed API access)
 
 ***
 
