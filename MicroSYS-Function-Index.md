@@ -43,3 +43,5 @@ MicroSYS Interrupts
 0x25: Commit File Data  
 0x26: Get File Entry  
 0x27: Append to File
+0x28: Get/Set Country
+0x29: Get Country Information
