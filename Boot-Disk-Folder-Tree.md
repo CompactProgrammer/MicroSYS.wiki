@@ -4,4 +4,4 @@
 `    CONFIG      .SYS`  
 `    SYSKERNEL   .SYS`  
 `    DRIVERS     <DIR>`  
-`        IO          .DEV`
+`        DEVICEIO    .DEV`
