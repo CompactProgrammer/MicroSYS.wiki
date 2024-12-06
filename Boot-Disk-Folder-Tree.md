@@ -4,4 +4,5 @@
 `  CONFIG      .SYS`  
 `  SYSKERNEL   .SYS`  
 `  DRIVERS     <DIR>`  
-`    DEVICEIO    .DEV`
+`    KEYBOARD    .DEV`  
+`    VGATEXT     .DEV`
