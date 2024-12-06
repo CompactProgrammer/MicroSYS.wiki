@@ -39,7 +39,7 @@ The root folder contains the entries for files and folders in the root of the di
 `0x18    2       First block of file`  
 `0x1a    2       Last block of file`  
 `0x1c    4       File size`  
-**Entry Flags**  
+### Entry Flags 
 `Bit Flag`  
 `0   Read-only`  
 `1   Hidden`  
@@ -47,5 +47,7 @@ The root folder contains the entries for files and folders in the root of the di
 `3   Backed up`  
 `4   Subfolder`  
 `5-7 Reserved`
+## Filenames
+The filename is an 11-byte string that is padded with spaces. SYSFS is not case-sensitive, so F.BIN and f.bin are the same file. There cannot be multiple files with the same name in a folder. The characters allowed in a filename are: A-Z, 0-9, spaces, apostrophe, '! # % & " () - @ ^ _ ~ {}'
 # Data Area
 This contains all the blocks of data in each file.
