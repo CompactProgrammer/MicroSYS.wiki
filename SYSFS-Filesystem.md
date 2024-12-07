@@ -1,10 +1,10 @@
 # SYSFS Features
 * Built-in support for Unicode long filenames
 * Maximum file size of 2^64 - 1 bytes
-* Filenames up to 1024 bytes in size
+* File name of up to 6,656 bytes
 
 # SYSFS Structure
-`| Boot block | Data contents table (DCT) | Data area |`
+`| Boot block | Block entry table (BET) | Data area |`
 
 # Boot Block
 The reserved block is the first few sectors of SYSFS. It contains the volume information and boot code. It must be at least one sector in size.
@@ -16,16 +16,17 @@ The reserved block is the first few sectors of SYSFS. It contains the volume inf
 `0x006  1    Sectors per block`  
 `0x007  1    Size of boot block in sectors`  
 `0x008  2    Sectors in volume`  
-`0x00a  1    Sectors per directory`  
-`0x00b  1    Sectors per DCT`  
+`0x00a  1    Blocks per directory`  
+`0x00b  1    Sectors per BET`  
 `0x00c  2    Sectors per track`  
 `0x00e  2    Number of heads`  
 `0x010  4    Sectors before filesystem`  
 `0x014  1    INT 0x13 drive number`  
 `0x015  1    Drive type`  
 `0x016  4    Volume serial number`  
-`0x01a  2    First DCT entry of root directory`  
-`0x01c  4    Reserved`  
+`0x01a  2    First BET entry of root directory`  
+`0x01c  1    Bytes per BET entry`  
+`0x01d  3    Reserved`  
 `0x020  32   Unicode volume label`  
 `0x040  446  Boot block`  
 `0x1fe  2    Boot signature`  
@@ -37,5 +38,41 @@ The reserved block is the first few sectors of SYSFS. It contains the volume inf
 `0xf2 1.2M floppy drive`  
 `0xf4 1.44M floppy drive`  
 `0xf7 720K floppy drive`  
-# Data Contents Table (DCT)
-The DCT is a table of 
+# Block Entry Table (BET)
+The BET is a table of 3-byte entries describing each block in a volume.
+## Entry
+`Start Size Contents`  
+`0x00  2    Next block entry in table (0xffff if last block of file)`  
+`0x02  1    Block usage`
+### Block Usages
+`Byte Usage`  
+`0x00 Unused`  
+`0x01 File`  
+`0x02 Directory`  
+`0xff Bad block`
+# Data Area
+The data area contains the contents of all files and directories.
+## Directories
+The root directory can be anywhere in the data area. The location and size of directories are in the volume information.
+# File & Directory Entry
+`Start Size Contents`  
+`0x00  4    File extension`  
+`0x04  2    Flags`
+`0x06  2    Creation time`  
+`0x08  2    Creation date`  
+`0x0a  2    Modify time`  
+`0x0c  2    Modify date`  
+`0x0e  1    Creation year`  
+`0x0f  1    Modify year`  
+`0x10  2    First BET entry of file`  
+`0x12  2    Low word of file size`  
+`0x14  2    High word of file size`  
+`0x16  2    Pointer to first filename entry`  
+`0x18  8    Reserved
+# Filename Entry
+`Start Size Contents`  
+`0x00  2    Pointer to next file name entry`  
+`0x02  1    Order of entry in filename sequence (starting with 0)`  
+`0x03  1    Reserved`  
+`0x04  2    Flags
+`0x06  26   Unicode filename
