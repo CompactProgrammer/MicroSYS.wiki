@@ -1,5 +1,4 @@
-## File Systems
-[SYSFS Information](https://github.com/CompactProgrammer/MicroSYS/wiki/SYSFS-Filesystem)  
+## File System
 [Boot Disk Folder Tree](https://github.com/CompactProgrammer/MicroSYS/wiki/Boot-Disk-Folder-Tree)
 
 ## Miscellaneous Structures
