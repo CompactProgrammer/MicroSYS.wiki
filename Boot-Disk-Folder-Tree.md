@@ -2,7 +2,7 @@
 `MICROSYS    <DIR>`  
 `  SHELL       .EXE`  
 `  CONFIG      .SYS`  
-`  SYSKERNEL   .SYS`  
+`  SYSKNL      .SYS`  
 `  DRIVERS     <DIR>`  
 `    KEYBOARD    .DEV`  
 `    VGATEXT     .DEV`
