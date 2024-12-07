@@ -74,5 +74,5 @@ The root directory can be anywhere in the data area. The location and size of di
 `0x00  2    Pointer to next file name entry`  
 `0x02  1    Order of entry in filename sequence (starting with 0)`  
 `0x03  1    Reserved`  
-`0x04  2    Flags
-`0x06  26   Unicode filename
+`0x04  2    Flags`  
+`0x06  26   Unicode filename`
