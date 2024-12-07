@@ -68,7 +68,7 @@ The root directory can be anywhere in the data area. The location and size of di
 `0x12  2    Low word of file size`  
 `0x14  2    High word of file size`  
 `0x16  2    Pointer to first filename entry`  
-`0x18  8    Reserved
+`0x18  8    Reserved`
 # Filename Entry
 `Start Size Contents`  
 `0x00  2    Pointer to next file name entry`  
