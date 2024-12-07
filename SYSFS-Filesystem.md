@@ -32,7 +32,8 @@ The reserved block is the first few sectors of SYSFS. It contains the volume inf
 `0x200  ...  Rest of boot block`
 ### Drive Types
 `Byte Type`  
-`0x80 Hard disk`  
+`0x80 Hard drive`  
+`0xe0 CD drive`  
 `0xf2 1.2M floppy drive`  
 `0xf4 1.44M floppy drive`  
 `0xf7 720K floppy drive`  
