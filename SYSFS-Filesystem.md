@@ -89,7 +89,7 @@ The root directory can be anywhere in the data area. The location and size of di
 `0x02  1    Order of entry in filename sequence (starting with 0)`  
 `0x03  1    Reserved`  
 `0x04  2    Flags (bit 5 must be set)`  
-`0x06  20   Unicode filename (0-9)`
+`0x06  20   Unicode filename (0-9)`  
 `0x1a  1    Size of entry`  
 `0x1b  1    Reserved`  
 `0x1c  4    Rest of Unicode filename (10-11)`
