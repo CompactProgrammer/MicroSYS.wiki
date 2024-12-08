@@ -57,7 +57,7 @@ The root directory can be anywhere in the data area. The location and size of di
 # File & Directory Entry
 `Start Size Contents`  
 `0x00  4    File extension`  
-`0x04  2    Flags`
+`0x04  2    Flags`  
 `0x06  2    Creation time`  
 `0x08  2    Creation date`  
 `0x0a  2    Modify time`  
