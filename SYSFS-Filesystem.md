@@ -54,7 +54,7 @@ The BET is a table of 3-byte entries describing each block in a volume.
 # Data Area
 The data area contains the contents of all files and directories.
 ## Directories
-The root directory can be anywhere in the data area. The location and size of directories are in the volume information.
+The root directory can be anywhere in the data area. The size of directories are in the volume information. The location of the root directory is there too.
 # File & Directory Entry
 `Start Size Contents`  
 `0x00  4    File extension`  
