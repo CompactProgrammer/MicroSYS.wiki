@@ -4,7 +4,7 @@
 * Filenames of up to 786,432 Unicode characters (1,572,864 bytes)
 
 # SYSFS Structure
-`| Boot block | Block entry table (BET) | Data area |`
+`| Boot block | Block entry table (BET) | Data area/root directory |`
 
 # Boot Block
 The reserved block is the first few sectors of SYSFS. It contains the volume information and boot code. It must be at least one sector in size.
