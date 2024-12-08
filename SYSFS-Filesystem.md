@@ -1,6 +1,6 @@
 # SYSFS Features
 * Built-in support for Unicode long filenames
-* Maximum file size of 2^64 - 1 bytes
+* Maximum file size of 2^48 - 1 bytes
 * Filenames of up to 6,656 bytes
 
 # SYSFS Structure
@@ -64,15 +64,32 @@ The root directory can be anywhere in the data area. The location and size of di
 `0x0c  2    Modify date`  
 `0x0e  1    Creation year`  
 `0x0f  1    Modify year`  
-`0x10  2    First BET entry of file`  
-`0x12  2    Low word of file size`  
-`0x14  2    High word of file size`  
+`0x10  2    Low word of file size (0-15)`  
+`0x12  2    First BET entry of file`  
+`0x14  2    Middle word of file size (16-31)`  
 `0x16  2    Pointer to first filename entry (cannot be 0xffff)`  
-`0x18  8    Reserved`
+`0x18  2    High word of file size (32-47)`  
+`0x1a  1    Size of entry`  
+`0x1b  5    Reserved`
+# Entry Flags
+`Bit Flag`  
+`0     Read-only`  
+`1     Hidden`  
+`2     System`  
+`3     Backed up`  
+`4     Directory`  
+`5     Filename entry`  
+`6-7   Reserved`  
+`8     Special '..' entry`  
+`9-10  Modify permission`  
+`11-15 Reserved`
 # Filename Entry
 `Start Size Contents`  
 `0x00  2    Pointer to next filename entry in sequence (0xffff if last filename entry)`  
 `0x02  1    Order of entry in filename sequence (starting with 0)`  
 `0x03  1    Reserved`  
-`0x04  2    Flags`  
-`0x06  26   Unicode filename`
+`0x04  2    Flags (bit 5 must be set)`  
+`0x06  20   Unicode filename (0-9)`
+`0x1a  1    Size of entry`  
+`0x1b  1    Reserved`  
+`0x1c  4    Rest of Unicode filename (10-11)`
