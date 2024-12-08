@@ -1,7 +1,7 @@
 # SYSFS Features
-* Built-in support for Unicode long filenames
+* Built-in support for Unicode
 * Maximum file size of 2^48 - 1 bytes
-* Filenames of up to 6,656 bytes
+* Filenames of up to 786,432 Unicode characters (1,572,864 bytes)
 
 # SYSFS Structure
 `| Boot block | Block entry table (BET) | Data area |`
@@ -86,8 +86,7 @@ The root directory can be anywhere in the data area. The location and size of di
 # Filename Entry
 `Start Size Contents`  
 `0x00  2    Pointer to next filename entry in sequence (0xffff if last filename entry)`  
-`0x02  1    Order of entry in filename sequence (starting with 0)`  
-`0x03  1    Reserved`  
+`0x02  2    Order of entry in filename sequence (starting with 0)`  
 `0x04  2    Flags (bit 5 must be set)`  
 `0x06  20   Unicode filename (0-9)`  
 `0x1a  1    Size of entry`  
