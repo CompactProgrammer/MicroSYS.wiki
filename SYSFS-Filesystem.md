@@ -1,7 +1,7 @@
 # SYSFS Features
 * Built-in support for Unicode long filenames
 * Maximum file size of 2^64 - 1 bytes
-* File name of up to 6,656 bytes
+* Filenames of up to 6,656 bytes
 
 # SYSFS Structure
 `| Boot block | Block entry table (BET) | Data area |`
