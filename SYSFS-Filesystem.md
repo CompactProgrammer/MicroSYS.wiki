@@ -80,10 +80,9 @@ The root directory can be anywhere in the data area. The size of directories are
 `3     Backed up`  
 `4     Directory`  
 `5     Filename entry`  
-`6-7   Reserved`  
-`8     Special '..' entry`  
-`9-10  Modify permission`  
-`11-15 Reserved`
+`6-7   Modify permission`  
+`8-9   Read permission`  
+`10-15 Reserved`
 # Filename Entry
 `Start Size Contents`  
 `0x00  2    Pointer to next filename entry in sequence (0xffff if last filename entry)`  
