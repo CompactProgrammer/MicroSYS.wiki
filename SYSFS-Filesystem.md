@@ -57,7 +57,7 @@ The data area contains the contents of all files and directories.
 The root directory can be anywhere in the data area. The size of directories are in the volume information. The location of the root directory is there too.
 # File & Directory Entry
 `Start Size Contents`  
-`0x00  4    File extension`  
+`0x00  4    File extension (NOT Unicode)`  
 `0x04  2    Flags`  
 `0x06  2    Creation time`  
 `0x08  2    Creation date`  
