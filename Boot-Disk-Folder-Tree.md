@@ -1,6 +1,6 @@
 `SYSBOOT     .SYS`  
 `MICROSYS    <DIR>`  
-`  SHELL       .EXE`  
+`  SYSSHELL    .EXE`  
 `  CONFIG      .SYS`  
 `  SYSKNL      .SYS`  
 `  DRIVERS     <DIR>`  
