@@ -8,7 +8,7 @@ This header is always given to the device driver in ES:SI when making a request.
 `0x04 4    Reserved`  
 `0x08 ...  Request data`
 
-Length of header: The length of the request header.
+Length of header: The length of the request header. This does not include request data.
 
 Length of data: The length of the request data. The size of the return data should be placed here before return.
 
