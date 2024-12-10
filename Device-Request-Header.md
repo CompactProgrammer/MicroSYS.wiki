@@ -10,10 +10,10 @@ This header is always given to the device driver in ES:SI when making a request.
 
 Length of header: The length of the request header.
 
-Length of data: The length of the request data.
+Length of data: The length of the request data. The size of the return data should be placed here before return.
 
 Command code: The [device request](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Requests) number.
 
 Error code: Filled by device driver before return.
 
-Request data: The data in the request.
+Request data: The data in the request. Data returned by the driver should be placed here before return.
