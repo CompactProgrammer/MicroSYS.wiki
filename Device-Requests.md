@@ -4,7 +4,7 @@
 0x02: Output to device (if output device)  
 0x03: Verify  
 0x04: Check for data from device  
-0x05: Get device status  
+0x05: Get device status (see below)  
 0x06: Open device  
 0x07: Close device
 
@@ -13,3 +13,10 @@
 0x09: Read sectors  
 0x0a: Write sectors  
 0x0b: Verify sectors
+
+### Get Device Status
+This returns a status byte.
+`Bit Contents`  
+`0   Input buffer contains data`  
+`1   Output buffer empty`  
+`2-7 Reserved
