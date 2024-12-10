@@ -27,6 +27,7 @@ Attributes: Bits describing the driver.
 `0   Supports verify`  
 `1   Supports check for data`  
 `2   Supports open/close`  
-`3-7 Reserved`
+`3   Requires initialization`  
+`4-7 Reserved`
 
 Device name: The name of the device, padded with spaces. Example: `"VGATEXT"`
