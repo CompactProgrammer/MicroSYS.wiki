@@ -15,7 +15,7 @@
 0x0b: Verify sectors
 
 ### Get Device Status
-This returns a status byte in the request data section of the Request Header.  
+This returns a status byte in the request data section of the [Request Header](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Request-Header).  
 `Bit Contents`  
 `0   Input buffer contains data`  
 `1   Output buffer empty`  
