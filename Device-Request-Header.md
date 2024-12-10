@@ -1,3 +1,5 @@
+This header is always given to the device driver when making a request.
+
 `Byte Size Contents`  
 `0x00 1    Length of request header`  
 `0x01 1    Length of request data`  
