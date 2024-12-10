@@ -3,7 +3,7 @@
 0x01: Read from device  
 0x02: Output to device  
 0x03: Verify  
-0x04: Output with verify  
+0x04: Check for data from device  
 0x05: Get device status  
 0x06: Open device  
 0x07: Close device
