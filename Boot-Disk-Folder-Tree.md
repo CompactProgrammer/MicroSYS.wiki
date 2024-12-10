@@ -5,4 +5,4 @@
 `  SYSKNL      .SYS`  
 `  DRIVERS     <DIR>`  
 `    KEYBOARD    .DEV`  
-`    VGATEXT     .DEV`
+`    EGATEXT     .DEV`
