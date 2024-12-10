@@ -17,6 +17,6 @@
 ### Get Device Status
 This returns a status byte in the request data section of the [Request Header](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Request-Header).  
 `Bit Contents`  
-`0   Input buffer contains data`  
-`1   Output buffer empty`  
+`0   Device output buffer contains data (can read from device)`  
+`1   Device input buffer empty (can write to device)`  
 `2-7 Reserved`
