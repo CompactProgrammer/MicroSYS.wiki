@@ -6,7 +6,8 @@ A device driver begins with this structure and this data stays in memory after i
 `3      2    Relocatable code segment`  
 `5      2    Relocatable data segment`  
 `7      1    Number of devices`  
-`8      8    Device name`
+`8      1    Attributes`  
+`9      7    Device name`
 
 Device Type: The type of device this driver is for. Device types:  
 `Byte Type`  
@@ -21,4 +22,10 @@ Relocatable code/data segment: Set both to 0, MicroSYS will set these segments.
 
 Number of devices: The number of devices that the driver supports.
 
-Device name: The name of the device, padded with spaces. Example: `"VGATEXT "`
+Attributes: Bits describing the driver.
+`Bit Attr`  
+`0   Supports verify`  
+`1   Supports check for data`  
+`2-7 Reserved`
+
+Device name: The name of the device, padded with spaces. Example: `"VGATEXT"`
