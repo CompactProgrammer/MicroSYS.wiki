@@ -12,6 +12,7 @@ When a device driver recieves and invalid request or encounters an error during 
 `0x08 Unknown failure`  
 `0x09 Bad request header structure`  
 `0x0a Initialization error`  
+`0x0b No data available`  
 `0xff Driver specific error`
 
-On driver specific errors (0xff), a pointer to an error string terminated by '$' should be returned in DS:SI.
+On driver specific errors (0xff), a pointer to an error string terminated by '$' should be returned in the request data of the request header.
