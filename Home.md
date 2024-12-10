@@ -3,7 +3,6 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 
 ## Features
 * Text user interface shell
-* Cooperative multitasking
 * Many built-in applications
 * New filesystem called SYSFS
 
