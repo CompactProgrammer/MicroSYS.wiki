@@ -7,7 +7,7 @@ A device driver begins with this structure and this data stays in memory after i
 `5      2    Relocatable data segment`  
 `7      1    Number of devices`  
 `8      1    Attributes`  
-`9      7    Device name`
+`9      7    Device name`  
 `16     2    Data required in 16 byte paragraphs (if 0 the data segment will be set to the code segment)`
 
 Device Type: The type of device this driver is for. Device types:  
