@@ -22,7 +22,7 @@ Relocatable code/data segment: Set both to 0, MicroSYS will set these segments.
 
 Number of devices: The number of devices that the driver supports.
 
-Attributes: Bits describing the driver.
+Attributes: Bits describing the driver.  
 `Bit Attr`  
 `0   Supports verify`  
 `1   Supports check for data`  
