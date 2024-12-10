@@ -5,6 +5,6 @@ When MicroSYS starts up, it looks for a file name CONFIG.SYS. If the file exists
 `API=      Install API`   
 `COUNTRY=  Country information`  
 `AUTOEXEC= Execute program after processing`  
-`SHELL=    Shell to execute`  
+`SHELL=    Shell to execute (must be an EXE file)`  
 `BOOTOPTS= Boot options`  
 `REM       Comment`
