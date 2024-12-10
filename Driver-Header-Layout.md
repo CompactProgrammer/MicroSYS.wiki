@@ -29,6 +29,7 @@ Attributes: Bits describing the driver.
 `1   Supports check for data`  
 `2   Supports open/close`  
 `3   Requires initialization`  
-`4-7 Reserved`
+`4   Supports write to address`  
+`5-7 Reserved`
 
 Device name: The name of the device, padded with spaces. Example: `"EGATEXT"`
