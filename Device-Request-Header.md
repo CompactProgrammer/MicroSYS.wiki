@@ -1,4 +1,4 @@
-This header is always given to the device driver in DS:SI when making a request.
+This header is always given to the device driver in ES:SI when making a request.
 
 `Byte Size Contents`  
 `0x00 1    Length of request header`  
