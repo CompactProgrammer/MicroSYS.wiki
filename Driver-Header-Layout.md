@@ -30,4 +30,4 @@ Attributes: Bits describing the driver.
 `3   Requires initialization`  
 `4-7 Reserved`
 
-Device name: The name of the device, padded with spaces. Example: `"VGATEXT"`
+Device name: The name of the device, padded with spaces. Example: `"EGATEXT"`
