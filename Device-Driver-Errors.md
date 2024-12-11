@@ -15,4 +15,4 @@ When a device driver recieves and invalid request or encounters an error during 
 `0x0b No data available`  
 `0xff Driver specific error`
 
-On driver specific errors (0xff), a pointer to an error string terminated by '$' should be returned in the request data section of the request header.
+On driver specific errors (0xff), an error string terminated by '$' should be returned in the request data section of the request header.
