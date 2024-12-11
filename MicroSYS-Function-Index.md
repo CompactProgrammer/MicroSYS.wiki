@@ -1,8 +1,8 @@
 ## MicroSYS Interrupts
-INT 0x16: Keyboard services
-INT 0x30: MicroSYS functions  
-INT 0x31: Critical error handler  
-INT 0x3f: Multiplex (installed API access)
+INT 0x16: Keyboard services  
+INT 0x20: MicroSYS functions  
+INT 0x21: Critical error handler  
+INT 0x2f: Multiplex (installed API access)
 
 ***
 
