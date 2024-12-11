@@ -18,7 +18,7 @@ There are multiple boot options that can affect the MicroSYS boot process. Each 
 `/L  Enable debug logging through COM1`  
 `/R  Disable automatic restart on failure`
 
-## Example CONGIG.SYS
+## Example CONFIG.SYS
 `SHELL=\MICROSYS\SHELL.EXE`  
 `BOOTOPTS=/I /L /D`  
 `DEVICE=\MICROSYS\KEYBOARD.DEV`  
