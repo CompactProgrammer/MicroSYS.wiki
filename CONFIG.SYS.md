@@ -7,7 +7,7 @@ When MicroSYS starts up, it looks for a file name CONFIG.SYS. If the file exists
 `AUTOEXEC= Execute program after processing`  
 `SHELL=    Shell to execute (must be an EXE file)`  
 `BOOTOPTS= Boot options`  
-`REM       Comment`
+`REM       Comment`  
 `cmd?=     Put a question mark after a command to prompt the user whether to execute it or not`
 
 ## BOOTOPTS
