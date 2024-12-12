@@ -33,3 +33,5 @@ Attributes: Bits describing the driver.
 `5-7 Reserved`
 
 Device name: The name of the device, padded with spaces. Example: `"EGATEXT"`
+
+Data required: The minimum size of the data segment in 4KB blocks.
