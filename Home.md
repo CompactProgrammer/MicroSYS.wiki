@@ -3,8 +3,10 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 
 ## Features
 * Text user interface shell
-* Many built-in applications
+* Entirely 16-bit
+* Lightweight
 * New filesystem called SYSFS
+* Fast boot
 
 ## Minimum Requirements
 * Processor: Intel 186 or compatible
