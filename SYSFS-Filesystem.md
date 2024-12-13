@@ -43,14 +43,19 @@ The reserved block is the first few sectors of SYSFS. It contains the volume inf
 `0xf4 1.44M floppy drive`  
 `0xf7 720K floppy drive`  
 # Block Entry Table (BET)
-The BET is a table of 16-bit words describing each block in a volume.
-## Entry Words
-`Word   Meaning`  
-`0x0000 Block not allocated`  
-`0xfffd Reserved block`  
-`0xfffe Bad block`  
-`0xffff Last block in file`  
-`Other  Block allocated, next block in file`  
+The BET is a table of 4-byte entries describing each block in a volume.
+## Entry
+`Start Size Contents`  
+`0x00  1    Block descriptor`  
+`0x01  1    Checksum of block`  
+`0x06  2    Next block in allocation`
+# Block Descriptors
+`Byte  Meaning`  
+`0x00  Block not allocated`  
+`0xfd  Reserved block`  
+`0xfe  Bad block`  
+`0xff  Last block in file`  
+`Other Block allocated`  
 # Data Area
 The data area contains the contents of all files and directories.
 ## Directories
