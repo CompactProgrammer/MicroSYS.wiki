@@ -45,12 +45,12 @@ The reserved block is the first few sectors of SYSFS. It contains the volume inf
 # Block Entry Table (BET)
 The BET is a table of 16-bit words describing each block in a volume.
 ## Entry Words
-Word   Meaning
-0x0000 Block not allocated
-0xfffd Reserved block
-0xfffe Bad block
-0xffff Last block in file
-Other  Block allocated, next block in file
+`Word   Meaning`  
+`0x0000 Block not allocated`  
+`0xfffd Reserved block`  
+`0xfffe Bad block`  
+`0xffff Last block in file`  
+`Other  Block allocated, next block in file`  
 # Data Area
 The data area contains the contents of all files and directories.
 ## Directories
