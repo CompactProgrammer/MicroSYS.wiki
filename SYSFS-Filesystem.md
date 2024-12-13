@@ -57,22 +57,21 @@ The data area contains the contents of all files and directories.
 The root directory can be anywhere in the data area. The size of directories are in the volume information. The location of the root directory is there too.
 # File & Directory Entry
 `Start Size Contents`  
-`0x00  4    File extension (NOT Unicode)`  
-`0x04  2    Flags`  
-`0x06  2    Creation time`  
-`0x08  2    Creation date`  
-`0x0a  2    Modify time`  
-`0x0c  2    Modify date`  
-`0x0e  1    Creation year`  
-`0x0f  1    Modify year`  
-`0x10  2    Low word of file size (0-15)`  
-`0x12  2    First BET entry of file`  
-`0x14  2    Middle word of file size (16-31)`  
-`0x16  2    Pointer to first filename entry (cannot be 0xffff)`  
-`0x18  2    High word of file size (32-47)`  
-`0x1a  1    Size of entry`  
-`0x1b  5    Reserved`  
-`0x20  32   16-character Unicode filename`
+`0x00  22   11-character Unicode filename`  
+`0x16  4    File extension (NOT Unicode)`  
+`0x1a  1    Flags`  
+`0x1b  2    Creation time`  
+`0x1d  2    Creation date`  
+`0x1f  2    Modify time`  
+`0x21  2    Modify date`  
+`0x23  1    Creation year`  
+`0x24  1    Modify year`  
+`0x25  2    Low word of file size (0-15)`  
+`0x27  2    First BET entry of file`  
+`0x29  2    Middle word of file size (16-31)`  
+`0x2b  1    Size of entry`  
+`0x2c  2    High word of file size (32-47)`  
+`0x2e  2    Reserved`  
 # Entry Flags
 `Bit Flag`  
 `0     Read-only`  
@@ -80,7 +79,4 @@ The root directory can be anywhere in the data area. The size of directories are
 `2     System`  
 `3     Backed up`  
 `4     Directory`  
-`5     Filename entry`  
-`6-7   Modify permission`  
-`8-9   Read permission`  
-`10-15 Reserved`
+`5-7   Reserved`
