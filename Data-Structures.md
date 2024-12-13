@@ -1,4 +1,4 @@
-## MicroSYS Startup
+## MicroSYS System Files
 [CONFIG.SYS](https://github.com/CompactProgrammer/MicroSYS/wiki/CONFIG.SYS)
 
 ## File System
