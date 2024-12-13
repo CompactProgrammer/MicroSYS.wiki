@@ -1,7 +1,10 @@
+# About SYSFS
+SYSFS is a filesystem heavily inspired by the FAT filesystem.
+
 # SYSFS Features
 * Built-in support for Unicode
 * Maximum file size of 2^48 - 1 bytes
-* 11 character Unicode filenames with 4 character extension
+* File names can be Unicode or UTF-8
 
 # SYSFS Structure
 `| Boot block | Block entry table (BET) | Data area/root directory |`
@@ -40,25 +43,22 @@ The reserved block is the first few sectors of SYSFS. It contains the volume inf
 `0xf4 1.44M floppy drive`  
 `0xf7 720K floppy drive`  
 # Block Entry Table (BET)
-The BET is a table of 3-byte entries describing each block in a volume.
-## Entry
-`Start Size Contents`  
-`0x00  2    Next block entry in table (0xffff if last block of file)`  
-`0x02  1    Block usage`
-### Block Usages
-`Byte Usage`  
-`0x00 Unused`  
-`0x01 File`  
-`0x02 Directory`  
-`0xff Bad block`
+The BET is a table of 16-bit words describing each block in a volume.
+## Entry Words
+Word   Meaning
+0x0000 Block not allocated
+0xfffd Reserved block
+0xfffe Bad block
+0xffff Last block in file
+Other  Block allocated, next block in file
 # Data Area
 The data area contains the contents of all files and directories.
 ## Directories
 The root directory can be anywhere in the data area. The size of directories are in the volume information. The location of the root directory is there too.
 # File & Directory Entry
 `Start Size Contents`  
-`0x00  22   11-character Unicode filename`  
-`0x16  4    File extension (NOT Unicode)`  
+`0x00  22   11-character Unicode or 22-character UTF-8 filename`  
+`0x16  4    File extension (NEVER Unicode)`  
 `0x1a  1    Flags`  
 `0x1b  2    Creation time`  
 `0x1d  2    Creation date`  
@@ -79,4 +79,5 @@ The root directory can be anywhere in the data area. The size of directories are
 `2     System`  
 `3     Backed up`  
 `4     Directory`  
-`5-7   Reserved`
+`5     Unicode filename (UTF-8 if 0)
+`6-7   Reserved`
