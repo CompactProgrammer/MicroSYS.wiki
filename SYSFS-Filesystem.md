@@ -71,7 +71,8 @@ The root directory can be anywhere in the data area. The size of directories are
 `0x16  2    Pointer to first filename entry (cannot be 0xffff)`  
 `0x18  2    High word of file size (32-47)`  
 `0x1a  1    Size of entry`  
-`0x1b  5    Reserved`
+`0x1b  5    Reserved`  
+`0x20  32   16-character Unicode filename`
 # Entry Flags
 `Bit Flag`  
 `0     Read-only`  
@@ -83,12 +84,3 @@ The root directory can be anywhere in the data area. The size of directories are
 `6-7   Modify permission`  
 `8-9   Read permission`  
 `10-15 Reserved`
-# Filename Entry
-`Start Size Contents`  
-`0x00  2    Pointer to next filename entry in sequence (0xffff if last filename entry)`  
-`0x02  2    Order of entry in filename sequence (starting with 0)`  
-`0x04  2    Flags (bit 5 must be set)`  
-`0x06  20   Unicode filename (0-9)`  
-`0x1a  1    Size of entry`  
-`0x1b  1    Reserved`  
-`0x1c  4    Rest of Unicode filename (10-11)`
