@@ -4,7 +4,7 @@ SYSFS is a filesystem heavily inspired by the FAT filesystem.
 # SYSFS Features
 * Requires a small memory footprint
 * Maximum file size of 2^48 - 1 bytes
-* File names can be Unicode or UTF-8
+* File names can be Unicode or ASCII
 
 # SYSFS Structure
 `| Boot block | Block entry table (BET) | Data area/root directory |`
@@ -62,8 +62,8 @@ The data area contains the contents of all files and directories.
 The root directory can be anywhere in the data area. The size of directories are in the volume information. The location of the root directory is there too.
 # File & Directory Entry
 `Start Size Contents`  
-`0x00  22   11-character Unicode or 22-character UTF-8 filename`  
-`0x16  4    File extension (NEVER Unicode)`  
+`0x00  22   11-character Unicode or 22-character ASCII filename`  
+`0x16  4    File extension (ALWAYS ASCII)`  
 `0x1a  1    Flags`  
 `0x1b  2    Creation time`  
 `0x1d  2    Creation date`  
@@ -84,5 +84,5 @@ The root directory can be anywhere in the data area. The size of directories are
 `2     System`  
 `3     Backed up`  
 `4     Directory`  
-`5     Unicode filename (UTF-8 if 0)`  
+`5     Unicode filename (ASCII if 0)`  
 `6-7   Reserved`
