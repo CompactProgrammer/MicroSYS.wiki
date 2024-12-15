@@ -1,8 +1,7 @@
 `Address Size Contents`  
 `0x00000 4K   IVT & BIOS`  
-`0x01000 16K  MicroSYS kernel`  
-`0x05000 8K   System drivers`  
-`0x07000 3K   Unused`  
+`0x01000 8K   MicroSYS kernel`  
+`0x03000 19K  System buffer`  
 `0x07c00 1K   Boot block`  
 `0x08000 8K   Bootloader`  
 `0x0a000 8K   System buffer`  
