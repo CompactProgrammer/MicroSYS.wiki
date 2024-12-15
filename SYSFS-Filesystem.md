@@ -30,7 +30,7 @@ The reserved block is the first few sectors of SYSFS. It contains the volume inf
 `0x01a  2    First BET entry of root directory`  
 `0x01c  1    Bytes per BET entry`  
 `0x01d  3    Reserved`  
-`0x020  32   Unicode volume label`  
+`0x020  32   16-character Unicode volume label`  
 `0x040  446  Boot block`  
 `0x1fe  2    Boot signature`  
 `0x200  ...  Rest of boot block`
