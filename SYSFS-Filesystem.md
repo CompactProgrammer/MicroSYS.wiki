@@ -52,6 +52,7 @@ The BET is a table of 4-byte entries describing each block in a volume.
 # Block Descriptors
 `Byte  Meaning`  
 `0x00  Block not allocated`  
+`0xfc  Root directory block`  
 `0xfd  Reserved block`  
 `0xfe  Bad block`  
 `0xff  Last block in file`  
