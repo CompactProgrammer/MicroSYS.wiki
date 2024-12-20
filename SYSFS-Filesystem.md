@@ -49,7 +49,7 @@ The BET is a table of 4-byte entries describing each block in a volume.
 `0x00  1    Block descriptor`  
 `0x01  1    Checksum of block`  
 `0x06  2    Next block in allocation`
-# Block Descriptors
+## Block Descriptors
 `Byte  Meaning`  
 `0x00  Block not allocated`  
 `0xfc  Root directory block`  
@@ -61,7 +61,7 @@ The BET is a table of 4-byte entries describing each block in a volume.
 The data area contains the contents of all files and directories.
 ## Directories
 The root directory can be anywhere in the data area. The size of directories are in the volume information. The location of the root directory is there too.
-# File & Directory Entry
+### File & Directory Entry
 `Start Size Contents`  
 `0x00  22   11-character Unicode or 22-character ASCII filename`  
 `0x16  4    File extension (ALWAYS ASCII)`  
@@ -78,7 +78,7 @@ The root directory can be anywhere in the data area. The size of directories are
 `0x2b  1    Size of entry`  
 `0x2c  2    High word of file size (32-47)`  
 `0x2e  2    Reserved`  
-# Entry Flags
+### Entry Flags
 `Bit Flag`  
 `0     Read-only`  
 `1     Hidden`  
