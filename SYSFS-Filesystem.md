@@ -1,5 +1,5 @@
 # About SYSFS
-SYSFS is a filesystem heavily inspired by the FAT filesystem.
+SYSFS is a filesystem inspired by the FAT filesystem.
 
 # SYSFS Features
 * Requires a small memory footprint
