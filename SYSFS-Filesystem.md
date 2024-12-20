@@ -86,4 +86,5 @@ The root directory can be anywhere in the data area. The size of directories are
 `3     Backed up`  
 `4     Directory`  
 `5     Unicode filename (ASCII if 0)`  
-`6-7   Reserved`
+`6     Reserved`  
+`7     Ignore entry`
