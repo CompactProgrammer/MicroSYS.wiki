@@ -7,7 +7,7 @@ SYSFS is a filesystem inspired by the FAT filesystem.
 * File names can be Unicode or ASCII
 
 # SYSFS Structure
-`| Boot block | Block entry table (BET) | Data area/root directory |`
+`| Boot block | Block entry table (BET) | Root directory | Data area |`
 
 # Boot Block
 The reserved block is the first few sectors of SYSFS. It contains the volume information and boot code. It must be at least one sector in size.
@@ -55,11 +55,9 @@ The BET is a table of 4-byte entries describing each block in a volume.
 `0xfe  Bad block`  
 `0xff  Last block in file`  
 `Other Block allocated`  
-# Data Area
-The data area contains the contents of all files and directories.
-## Directories
+# Directories
 The root directory starts right after the BET. The size of directories are in the volume information.
-### File & Directory Entry
+## File & Directory Entry
 `Start Size Contents`  
 `0x00  22   11-character Unicode or 22-character ASCII filename`  
 `0x16  4    File extension (ALWAYS ASCII)`  
@@ -86,3 +84,5 @@ The root directory starts right after the BET. The size of directories are in th
 `5   Unicode filename (ASCII if 0)`  
 `6   Reserved`  
 `7   Ignore entry`
+# Data Area
+The data area contains the contents of all files and directories.
