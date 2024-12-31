@@ -6,7 +6,7 @@ INT 0x2f: Multiplex (installed API access)
 
 ***
 
-## Functions
+## MicroSYS Functions
 0x00: Terminate  
 0x01: Device Input    
 0x02: No-wait Device Input  
