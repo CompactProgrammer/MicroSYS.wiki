@@ -13,14 +13,13 @@ When MicroSYS starts up, it looks for a UTF-16 file named CONFIG.SYS. If the fil
 ## BOOTOPTS
 There are multiple boot options that can affect the MicroSYS boot process. Each option is separated by a space.
 
-`/D  Disable 2 second delay before booting`  
 `/I  Install/reinstall MicroSYS on next boot`  
 `/L  Enable debug logging through COM1`  
 `/R  Disable automatic restart on failure`
 
 ## Example CONFIG.SYS
 `SHELL=\MICROSYS\SHELL.EXE`  
-`BOOTOPTS=/I /L /D`  
+`BOOTOPTS=/I /L`  
 `DEVICE=\MICROSYS\KEYBOARD.DEV`  
 `API?=\MICROSYS\OPTIONAL.API`  
 `COUNTRY=USA`  
