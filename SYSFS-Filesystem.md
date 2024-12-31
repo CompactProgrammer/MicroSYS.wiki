@@ -59,19 +59,19 @@ The BET is a table of 4-byte entries describing each block in a volume.
 The root directory starts right after the BET. The size of directories are in the volume information.
 ## File & Directory Entry
 `Start Size Contents`  
-`0x00  22   11-character Unicode or 22-character ASCII filename`  
-`0x16  4    File extension (ALWAYS ASCII)`  
-`0x1a  1    Flags`  
-`0x1b  2    Creation time`  
-`0x1d  2    Creation date`  
-`0x1f  2    Modify time`  
-`0x21  2    Modify date`  
-`0x23  1    Creation year`  
-`0x24  1    Modify year`  
-`0x25  2    Low word of file size (0-15)`  
-`0x27  2    First BET entry of file`  
-`0x29  2    Middle word of file size (16-31)`  
-`0x2b  1    Size of entry`  
+`0x00  1    Size of entry`  
+`0x01  22   11-character Unicode or 22-character ASCII filename`  
+`0x17  4    File extension (ALWAYS ASCII)`  
+`0x1b  1    Flags`  
+`0x1c  2    Creation time`  
+`0x1e  2    Creation date`  
+`0x20  2    Modify time`  
+`0x22  2    Modify date`  
+`0x24  1    Creation year`  
+`0x25  1    Modify year`  
+`0x26  2    Low word of file size (0-15)`  
+`0x28  2    First BET entry of file`  
+`0x2a  2    Middle word of file size (16-31)`  
 `0x2c  2    High word of file size (32-47)`  
 `0x2e  2    Reserved`  
 ### Entry Flags
