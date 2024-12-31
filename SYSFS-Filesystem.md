@@ -27,9 +27,8 @@ The reserved block is the first few sectors of SYSFS. It contains the volume inf
 `0x014  1    INT 0x13 drive number`  
 `0x015  1    Drive type`  
 `0x016  4    Volume serial number`  
-`0x01a  2    First BET entry of root directory`  
-`0x01c  1    Bytes per BET entry`  
-`0x01d  3    Reserved`  
+`0x01a  1    Bytes per BET entry`  
+`0x01b  5    Reserved`  
 `0x020  32   16-character Unicode volume label`  
 `0x040  446  Boot block`  
 `0x1fe  2    Boot signature`  
@@ -52,7 +51,6 @@ The BET is a table of 4-byte entries describing each block in a volume.
 ## Block Descriptors
 `Byte  Meaning`  
 `0x00  Block not allocated`  
-`0xfc  Root directory block`  
 `0xfd  Reserved block`  
 `0xfe  Bad block`  
 `0xff  Last block in file`  
@@ -60,7 +58,7 @@ The BET is a table of 4-byte entries describing each block in a volume.
 # Data Area
 The data area contains the contents of all files and directories.
 ## Directories
-The root directory can be anywhere in the data area. The size of directories are in the volume information. The location of the root directory is there too.
+The root directory starts right after the BET. The size of directories are in the volume information.
 ### File & Directory Entry
 `Start Size Contents`  
 `0x00  22   11-character Unicode or 22-character ASCII filename`  
@@ -80,11 +78,11 @@ The root directory can be anywhere in the data area. The size of directories are
 `0x2e  2    Reserved`  
 ### Entry Flags
 `Bit Flag`  
-`0     Read-only`  
-`1     Hidden`  
-`2     System`  
-`3     Backed up`  
-`4     Directory`  
-`5     Unicode filename (ASCII if 0)`  
-`6     Reserved`  
-`7     Ignore entry`
+`0   Read-only`  
+`1   Hidden`  
+`2   System`  
+`3   Backed up`  
+`4   Directory`  
+`5   Unicode filename (ASCII if 0)`  
+`6   Reserved`  
+`7   Ignore entry`
