@@ -11,7 +11,7 @@ When MicroSYS starts up, it looks for a UTF-16 file named CONFIG.SYS. If the fil
 `cmd?=     Put a question mark after a command to prompt the user whether to execute it or not`
 
 ## BOOTOPTS
-There are multiple boot options that can affect the MicroSYS boot process. Each option is separated by a space.
+There are multiple boot options that change how MicroSYS operates. Each option is separated by a space.
 
 `/I  Install/reinstall MicroSYS on next boot`  
 `/L  Enable debug logging through COM1`  
