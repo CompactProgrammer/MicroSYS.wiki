@@ -1,4 +1,4 @@
-When MicroSYS starts up, it looks for a file name CONFIG.SYS. If the file exists, it is read and processed as a list of configuration commands.
+When MicroSYS starts up, it looks for a UTF-16 file named CONFIG.SYS. If the file exists, it is read and processed as a list of configuration commands.
 
 `Command   Function`  
 `DEVICE=   Install device driver`  
