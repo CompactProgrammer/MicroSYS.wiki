@@ -6,7 +6,7 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 * Entirely 16-bit
 * Lightweight
 * New filesystem called SYSFS
-* Fast boot times
+* Small disk space
 
 ## Minimum Requirements
 * Processor: Intel 186 or compatible
