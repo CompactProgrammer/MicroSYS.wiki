@@ -1,7 +1,7 @@
 `SYSBOOT     .SYS`  
+`CONFIG      .SYS`  
 `MICROSYS    <DIR>`  
 `  SYSSHELL    .EXE`  
-`  CONFIG      .SYS`  
 `  SYSKNL      .SYS`  
 `  DRIVERS     <DIR>`  
 `    KEYBOARD    .DEV`  
