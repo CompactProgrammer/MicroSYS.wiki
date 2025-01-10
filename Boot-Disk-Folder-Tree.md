@@ -1,5 +1,4 @@
 `SYSBOOT     .SYS`  
-`CONFIG      .SYS`  
 `MICROSYS    <DIR>`  
 `  SYSSHELL    .EXE`  
 `  SYSKNL      .SYS`  
