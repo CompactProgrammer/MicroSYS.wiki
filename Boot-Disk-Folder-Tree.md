@@ -1,5 +1,5 @@
 `SYSBOOT     .SYS`  
-`SYSKNL      .SYS`  
+`SYSKERNEL   .SYS`  
 `MICROSYS    <DIR>`  
 `  SYSSHELL    .EXE`  
 `  KEYBOARD    .DEV`
