@@ -3,7 +3,7 @@ SYSFS is a filesystem inspired by the FAT filesystem.
 
 # SYSFS Features
 * Requires a small memory footprint
-* Maximum file size of 2^48 - 1 bytes
+* Maximum file size of 2^48 - 1 bytes (~256TB)
 * File names can be Unicode or ASCII
 
 # SYSFS Structure
