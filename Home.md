@@ -5,6 +5,7 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 * Text user interface shell
 * Entirely 16-bit
 * Lightweight
+* Uses FAT16 filesystem
 
 ## Minimum Requirements
 * Processor: Intel 186 or compatible
