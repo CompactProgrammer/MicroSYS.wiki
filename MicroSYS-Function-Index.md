@@ -45,7 +45,7 @@ INT 0x2f: Multiplex (installed API access)
 0x23: Get/Set File Date  
 0x24: Lock/Unlock File  
 0x25: Commit File Data  
-0x26: Get File Entry  
+0x26: Get File Date & Time  
 0x27: Append to File  
 0x28: Get/Set Country  
 0x29: Get Country Information
