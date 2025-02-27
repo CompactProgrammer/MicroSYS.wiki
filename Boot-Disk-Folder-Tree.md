@@ -1,5 +1,6 @@
-`SYSBOOT     .SYS`  
-`SYSKERNEL   .SYS`  
-`MICROSYS    <DIR>`  
-`  SYSSHELL    .EXE`  
-`  KEYBOARD    .DEV`
+`BOOT      .SYS`  
+`KERNEL    .SYS`  
+`MICROSYS  <DIR>`  
+`  SHELL     .EXE`  
+`  DRIVERS   <DIR>`  
+`    KEYBOARD  .DEV`
