@@ -7,7 +7,7 @@ A device driver begins with this structure and this data stays in memory after i
 `5      2    Relocatable data segment`  
 `7      1    Attributes`  
 `8      8    Device name`  
-`16     1    Data required in 4KB blocks (if 0 the data segment will be set to the code segment)`
+`16     1    Data required in 2KB blocks`
 
 Device Type: The type of device this driver is for. Device types:  
 `Byte Type`  
@@ -33,4 +33,4 @@ Attributes: Bits describing the driver.
 
 Device name: The name of the device, padded with spaces. Example: `"EGATEXT "`
 
-Data required: The minimum size of the data segment in 4KB blocks.
+Data required: The minimum size of the data segment in 2KB blocks. If 0 the data segment will be set to the code segment.
