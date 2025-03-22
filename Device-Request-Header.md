@@ -16,4 +16,4 @@ Command code: The [device request](https://github.com/CompactProgrammer/MicroSYS
 
 Error code: Filled by device driver before return.
 
-Request data: The data in the request. Data returned by the driver should be placed here before return.
+Request data: The data in the request. This contains all the parameters in a request. Data returned by the driver should be placed here before return.
