@@ -1,5 +1,4 @@
-1. BIOS passes control to the boot disk.
-2. The first sector loads and executes the BOOT.SYS file.
+1. BIOS passes control to the boot disk (BOOT.SYS file).
 3. BOOT.SYS initializes some devices that don't use a driver.
 5. BOOT.SYS then searches for the MicroSYS kernel and executes it.
 6. The kernel does some miscellaneous operations to set itself up.
