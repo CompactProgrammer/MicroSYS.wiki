@@ -33,4 +33,4 @@ Attributes: Bits describing the driver.
 
 Device name: The name of the device, padded with spaces. Example: `"EGATEXT "`
 
-Data required: The minimum size of the data segment in 2KB blocks. If 0 the data segment will be set to the code segment.
+Data required: The minimum size of the data segment in 2KB blocks. The segment containing this memory allocation will be placed in ES. If required data is 0 then ES will be set to the code segment.
