@@ -1,7 +1,7 @@
-When MicroSYS starts up, it looks for a UTF-16 file named CONFIG.SYS. If the file exists, it is read and processed as a list of configuration commands.
+When MicroSYS starts up, it looks for a file named BOOTCONFIG.SYS. If the file exists, it is read and processed as a list of configuration commands.
 
 `Command   Function`  
-`DEVICE=   Install device driver`  
+`DRIVER=   Install specific driver`  
 `API=      Install API`   
 `COUNTRY=  Country information`  
 `AUTOEXEC= Execute programs after processing`  
@@ -17,11 +17,10 @@ There are multiple boot options that change how MicroSYS operates. Each option i
 `/L  Enable debug logging through COM1`  
 `/R  Disable automatic restart on failure`
 
-## Example CONFIG.SYS
+## Example BOOTCONFIG.SYS
 `SHELL=MICROSYS\SHELL.EXE`  
 `BOOTOPTS=/I /L`  
-`DEVICE=MICROSYS\KEYBOARD.DEV`  
+`DRIVER=MICROSYS\KEYBOARD.DEV`  
 `API?=MICROSYS\OPTIONAL.API`  
 `COUNTRY=USA`  
-`AUTOEXEC=MICROSYS\FIRST.EXE`  
-`AUTOEXEC=MICROSYS\SECOND.EXE`
+`AUTOEXEC=MICROSYS\AUTOEXEC.CMD`
