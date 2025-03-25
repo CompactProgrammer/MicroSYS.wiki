@@ -1,6 +1,11 @@
 ## File System
 [Boot Disk Folder Tree](https://github.com/CompactProgrammer/MicroSYS/wiki/Boot-Disk-Folder-Tree)
 
-## Miscellaneous Structures
-[General Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/General-Memory-Map)  
+## Startup Structures
+[Boot Config](https://github.com/CompactProgrammer/MicroSYS/wiki/Boot-Config)
+
+## Memory
+[General Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/General-Memory-Map) 
+
+## Miscellaneous Structures 
 [Device Driver Structures](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Drivers)
