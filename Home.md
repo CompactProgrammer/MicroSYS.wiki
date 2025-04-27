@@ -5,10 +5,15 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 * Text user interface shell
 * Entirely 16-bit
 * Lightweight
-* Supports ISO 9660 and FAT16 filesystems
+* Supports ISO 9660
 
 ## Minimum Requirements
 * Processor: Intel 186 or compatible
 * Memory: 128K (320K recommended)
 * Storage: CD-ROM drive
 * Video: EGA or compatible
+
+## Planned Features
+* Support for FAT filesystems
+* More APIs
+* Support for more devices
