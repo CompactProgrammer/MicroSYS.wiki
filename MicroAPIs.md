@@ -1,0 +1,1 @@
+MicroAPIs can help MicroSYS interface with devices like keyboards, graphics cards, and many other devices.
