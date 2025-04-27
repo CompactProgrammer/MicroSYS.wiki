@@ -1,4 +1,4 @@
-When a device driver recieves and invalid request or encounters an error during operation, the error code should be returned in the error code field of the [Device Request Header](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Request-Header).
+When a device driver recieves and invalid request or encounters an error during operation, the error code should be returned in AL.
 
 `Code Error`  
 `0x00 No error`  
@@ -13,6 +13,4 @@ When a device driver recieves and invalid request or encounters an error during 
 `0x09 Bad request header structure`  
 `0x0a Initialization error`  
 `0x0b No data available`  
-`0xff Driver specific error`
-
-On driver specific errors (0xff), an error string terminated by 0x00 should be returned in the request data section of the request header.
+`0xff Other error`
