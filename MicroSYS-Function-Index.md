@@ -1,7 +1,7 @@
 ## MicroSYS Interrupts
 INT 0x20: Quick access to MicroSYS functions  
 INT 0x21: Critical error handler  
-INT 0x2f: Multiplex (MicroAPI access)
+INT 0x2f: MicroAPI access
 
 ***
 
