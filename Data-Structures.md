@@ -8,4 +8,4 @@
 [General Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/General-Memory-Map)  
 
 ## Miscellaneous Structures 
-[MicroAPI Structures](https://github.com/CompactProgrammer/MicroSYS/wiki/APIs)
+[MicroAPI Structures](https://github.com/CompactProgrammer/MicroSYS/wiki/MicroAPIs)
