@@ -2,5 +2,4 @@ MicroAPIs can help MicroSYS interface with devices like keyboards, graphics card
 
 [.API files](https://github.com/CompactProgrammer/MicroSYS/wiki/.API-Files)  
 [Calling a function](https://github.com/CompactProgrammer/MicroSYS/wiki/Calling-a-MicroAPI-Function)  
-Error codes  
-API commands  
+[Error codes](https://github.com/CompactProgrammer/MicroSYS/wiki/Error-Codes)  
