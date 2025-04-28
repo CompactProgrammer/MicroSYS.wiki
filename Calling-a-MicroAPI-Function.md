@@ -4,7 +4,7 @@ To call a MicroAPI function, you must:
 3. A pointer to the returned data is in DS:SI
 
 ## API Call Header
-The API call header contains the API to use, function of the API, and parameters of the function.
+The API call header contains the API to use, function of the API, and parameters of the function.  
 `Start Size Contents`  
 `0x00  1    Length of header (16)`  
 `0x01  1    Length of parameter section (0 if no parameters)`  
