@@ -7,4 +7,4 @@ MicroAPIs help MicroSYS interface with devices like keyboards, graphics cards, a
 
 ## MicroAPIs
 [System functions](https://github.com/CompactProgrammer/MicroSYS/wiki/MicroSYS-System-Functions)  
-Clipboard access
+[Clipboard access](https://github.com/CompactProgrammer/MicroSYS/wiki/Clipboard-Access-API)
