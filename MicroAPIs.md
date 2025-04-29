@@ -6,5 +6,5 @@ MicroAPIs help MicroSYS interface with devices like keyboards, graphics cards, a
 [Error codes](https://github.com/CompactProgrammer/MicroSYS/wiki/MicroAPI-Error-Codes)  
 
 ## MicroAPIs
-MicroSYS system functions  
+[MicroSYS system functions](https://github.com/CompactProgrammer/MicroSYS/wiki/MicroSYS-System-Functions)  
 Clipboard access
