@@ -8,5 +8,5 @@
 [General Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/General-Memory-Map)  
 
 ## Miscellaneous Structures 
-[MicroAPI Structures](https://github.com/CompactProgrammer/MicroSYS/wiki/MicroAPIs)
-Interrupts List
+[MicroAPI Structures](https://github.com/CompactProgrammer/MicroSYS/wiki/MicroAPIs)  
+List of Interrupts
