@@ -6,3 +6,8 @@ This is the list of interrupts available to the user.
 `0x11       Legacy equipment check`  
 `0x12       Get memory size`  
 `0x13       Disk services`  
+`0x14       Serial port services`  
+`0x15       Misc. services`  
+`0x16       Quick access to keyboard API`  
+`0x17       Reserved`  
+`0x18
