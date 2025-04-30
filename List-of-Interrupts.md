@@ -9,5 +9,5 @@ This is the list of interrupts available to the user.
 `0x14       Serial port services`  
 `0x15       Misc. services`  
 `0x16       Quick access to keyboard API`  
-`0x17       Reserved`  
-`0x18
+`0x17-0x18  Reserved`  
+`0x19       Reboot`
