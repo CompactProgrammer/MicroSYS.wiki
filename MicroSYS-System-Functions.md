@@ -1,4 +1,4 @@
-This is a list of functions built in to the system.
+This is a list of functions built in to the system. To execute a function, call INT 0x20 or call the API from INT 0x21.
 ## 0x00: Terminate  
 ## 0x01: Device Input    
 ## 0x02: No-wait Device Input  
