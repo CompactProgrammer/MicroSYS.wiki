@@ -13,3 +13,5 @@ This is the list of interrupts available to the user.
 `0x19     Reboot`  
 `0x1a     Timer services`  
 `0x1b-1f  Misc. services and pointers`  
+`0x20     API access`
+`0x21-ff  General-purpose`
