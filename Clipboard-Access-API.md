@@ -17,3 +17,5 @@ This API provides clipboard functionality, like adding, removing, and making cha
 ## 0x05: Get/Set Size of Entry
 ## 0x06: Get Segment of Entry
 ## 0x07: Get ID of Most Recently Created Entry
+## 0x08: List All Entries
+## 0x09: Get/Set Data in Entry
