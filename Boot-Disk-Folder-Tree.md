@@ -8,7 +8,7 @@
 `  CALC      .EXE`  
 `  CALENDAR  .EXE`  
 `  CLOCK     .EXE`  
-`  CMDPRMPT  .EXE`
+`  CMDPRMPT  .EXE`  
 `  DISKMAN   .EXE`  
 `  FILEMAN   .EXE`  
 `  PAINT     .EXE`  
