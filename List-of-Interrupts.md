@@ -14,4 +14,5 @@ This is the list of interrupts available to the user.
 `0x1a     Timer services`  
 `0x1b-1f  Misc. services and pointers`  
 `0x20     API access`  
-`0x21-ff  General-purpose`
+`0x21     Quick access to system API`  
+`0x22-ff  General-purpose`
