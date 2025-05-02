@@ -1,6 +1,13 @@
 `BOOT      .SYS`  
+`KERNEL    .SYS`  
 `MICROSYS  <DIR>`  
-`  KERNEL    .SYS`  
-`  SHELL     .EXE`  
-`  DRIVERS   <DIR>`  
-`    KEYBOARD  .DEV`
+`  CLIPBRD   .API`  
+`  EGAVIDEO  .API`  
+`APPS      <DIR>`  
+`  TEXTEDIT  .EXE`  
+`  FILEMAN   .EXE`  
+`  CALC      .EXE`  
+`  PAINT     .EXE`  
+`  CLOCK     .EXE`  
+`  CALENDAR  .EXE`  
+`  DISKMAN   .EXE`  
