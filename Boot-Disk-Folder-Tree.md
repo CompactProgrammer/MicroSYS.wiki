@@ -1,13 +1,15 @@
 `BOOT      .SYS`  
 `KERNEL    .SYS`  
 `MICROSYS  <DIR>`  
-`  CLIPBRD   .API`  
+`  BACKUP    .EXE`  
 `  EGAVIDEO  .API`  
+`  CLIPBRD   .API`  
 `APPS      <DIR>`  
-`  TEXTEDIT  .EXE`  
-`  FILEMAN   .EXE`  
 `  CALC      .EXE`  
-`  PAINT     .EXE`  
-`  CLOCK     .EXE`  
 `  CALENDAR  .EXE`  
+`  CLOCK     .EXE`  
+`  CMDPRMPT  .EXE`
 `  DISKMAN   .EXE`  
+`  FILEMAN   .EXE`  
+`  PAINT     .EXE`  
+`  TEXTEDIT  .EXE`  
