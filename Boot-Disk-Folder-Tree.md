@@ -10,6 +10,5 @@
 `  CLOCK     .EXE`  
 `  CMDPRMPT  .EXE`  
 `  DISKMAN   .EXE`  
-`  FILEMAN   .EXE`  
 `  PAINT     .EXE`  
 `  TEXTEDIT  .EXE`  
