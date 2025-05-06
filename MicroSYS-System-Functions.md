@@ -41,15 +41,12 @@ There are two ways to call system functions. The first is to make a call header 
 ## 0x1b: Get/Set File Cursor  
 ## 0x1c: Read File  
 ## 0x1d: Write File  
-## 0x1e: Delete File  
-## 0x1f: Move File  
-## 0x20: Get/Set File Flags  
-## 0x21: Rename File  
-## 0x22: Get/Set File Time  
-## 0x23: Get/Set File Date  
-## 0x24: Lock/Unlock File  
+## 0x1e: Append to File  
+## 0x1f: Delete File  
+## 0x20: Move File  
+## 0x20: Copy File
+## 0x21: Get/Set File Flags  
+## 0x22: Rename File  
+## 0x23: Get File Time  
+## 0x24: Get File Date  
 ## 0x25: Commit File Data  
-## 0x26: Get File Date & Time  
-## 0x27: Append to File  
-## 0x28: Get/Set Country  
-## 0x29: Get Country Information
