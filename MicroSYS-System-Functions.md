@@ -16,7 +16,7 @@ There are two ways to call system functions. The first is to make a call header 
 `Offset Size Contents`  
 `0x00   2    Exit code`  
 ### Returns
-Nothing
+None
 ### Info
 Terminates the program.
 ## 0x01: Get/Set Default Disk  
@@ -36,7 +36,7 @@ Gets or sets the default disk that MicroSYS uses in file operations.
 `0x01   2    Segment of handler`  
 `0x03   2    Offset of handler`  
 ### Returns
-Nothing
+None
 ### Info
 Sets an interrupt vector to a different handler.
 ## 0x03: Get/Set Date  
@@ -69,7 +69,7 @@ Gets or sets the current date stored in the real-time clock. Uses BCD in 24-hour
 Gets or sets the current time stored in the real-time clock. Uses BCD in 24-hour time.
 ## 0x05: Get MicroSYS Version  
 ### Parameters
-Nothing
+None
 ### Returns
 `Offset Size Contents`  
 `0x00   1    Major version number`  
