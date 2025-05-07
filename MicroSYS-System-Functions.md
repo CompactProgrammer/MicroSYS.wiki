@@ -12,7 +12,12 @@ There are two ways to call system functions. The first is to make a call header 
 `0x10  ...  Parameters (varies by function)`
 
 ## 0x00: Terminate  
-## 0x01: Device Input    
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Exit code`  
+### Info
+Terminates the program.
+## 0x01: Device Input  
 ## 0x02: No-wait Device Input  
 ## 0x03: Get/Set Input Device  
 ## 0x04: Output Character  
