@@ -68,8 +68,38 @@ Gets or sets the current date stored in the real-time clock. Uses BCD in 24-hour
 ### Info
 Gets or sets the current time stored in the real-time clock. Uses BCD in 24-hour time.
 ## 0x05: Get MicroSYS Version  
+### Parameters
+Nothing
+### Returns
+`Offset Size Contents`  
+`0x00   1    Major version number`  
+`0x01   1    Minor version number`  
+`0x02   2    Build ID`  
+### Info
+Returns the version of MicroSYS in BCD format (ex: 0x0110 = 1.10)
 ## 0x06: Terminate Stay Resident  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Exit code`  
+`0x02   2    Segment of code section to keep resident`  
+`0x04   2    Size of section to keep resident`  
+`0x06   2    Size of new data segment`
+### Returns
+`Offset Size Contents`  
+`0x00   2    Relocatable code segment of TSR`  
+`0x02   2    Relocatable data segment of TSR`
+### Info
+Terminates the program, but keeps a section of the program around. Can be used for things like interrupts, non-MicroAPI drivers, and more.
 ## 0x07: Get Drive Information  
+### Parameters
+None
+### Returns
+`Offset Size Contents`  
+`0x00   1    Drive type`  
+`0x01   1    INT 0x13 drive number`  
+`0x02   2    Size of drive in KB`  
+### Info
+Returns information about the current drive.
 ## 0x08: Get Boot Drive  
 ## 0x09: Get Disk Free Space  
 ## 0x0a: Load Program  
