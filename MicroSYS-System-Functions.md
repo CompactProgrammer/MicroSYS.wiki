@@ -101,14 +101,73 @@ None
 ### Info
 Returns information about the current drive.
 ## 0x08: Get Boot Drive  
-## 0x09: Get Disk Free Space  
+### Parameters
+None
+### Returns
+`Offset Size Contents`  
+`0x00   1    Boot drive`
+### Info
+Returns what drive MicroSYS started up from.
+## 0x09: Get Drive Free Space  
+### Parameters
+None
+### Returns
+`Offset Size Contents`  
+`0x00   2    Free space of drive in KB`
+### Info
+Returns the amount of free space in a drive.
 ## 0x0a: Load Program  
+### Parameters
+`Offset Size Contents`  
+`0x00   ...  Filename of program`
+### Returns
+None
+### Info
+Loads a program into memory. The length of the parameter section is the length of the filename.
 ## 0x0b: Execute Loaded Program  
-## 0x0c: Get Error Info  
+### Parameters
+None
+### Returns
+None
+### Info
+Jumps to the loaded program.
+## 0x0c: Reserved
+This function has no use.
 ## 0x0d: Allocate Memory  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Memory to allocate in KB`  
+### Returns
+`Offset Size Contents`  
+`0x00   2    Memory allocated in KB`  
+`0x02   2    Allocation ID`
+### Info
+Allocates memory.
 ## 0x0e: Free Memory  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Allocation ID`
+### Returns
+None
+### Info
+Frees a chunk of allocated memory.
 ## 0x0f: Resize Memory Allocation  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Allocation ID`  
+`0x02   2    Size to set to in KB`
+### Returns
+None
+### Info
+Changes the size of a memory allocation.
 ## 0x10: Get Exit Code  
+### Parameters
+None
+### Returns
+`Offset Size Contents`  
+`0x00   2    Exit code`
+### Info
+Returns the exit code of the terminated program.
 ## 0x11: Create File  
 ## 0x12: Open File  
 ## 0x13: Close File  
