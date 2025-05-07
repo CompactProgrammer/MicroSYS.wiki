@@ -12,46 +12,85 @@ There are two ways to call system functions. The first is to make a call header 
 `0x10  ...  Parameters (varies by function)`
 
 ## 0x00: Terminate  
-### Parameters
+### Parameters  
 `Offset Size Contents`  
 `0x00   2    Exit code`  
+### Returns
+Nothing
 ### Info
 Terminates the program.
-## 0x01: Device Input  
-## 0x02: No-wait Device Input  
-## 0x03: Get/Set Input Device  
-## 0x04: Output Character  
-## 0x05: Get/Set Output Device  
-## 0x06: Output String  
-## 0x07: Get Input Device Status  
-## 0x08: Get/Set Default Disk  
-## 0x09: Set INT Vector  
-## 0x0a: Get/Set Date  
-## 0x0b: Get/Set Time  
-## 0x0c: Get MicroSYS Version  
-## 0x0d: Terminate Stay Resident  
-## 0x0e: Get Drive Information  
-## 0x0f: Get Boot Drive  
-## 0x10: Get Disk Free Space  
-## 0x11: Load Program  
-## 0x12: Execute Loaded Program  
-## 0x13: Get Error Info  
-## 0x14: Allocate Memory  
-## 0x15: Free Memory  
-## 0x16: Resize Memory Allocation  
-## 0x17: Get Exit Code  
-## 0x18: Create File  
-## 0x19: Open File  
-## 0x1a: Close File  
-## 0x1b: Get/Set File Cursor  
-## 0x1c: Read File  
-## 0x1d: Write File  
-## 0x1e: Append to File  
-## 0x1f: Delete File  
-## 0x20: Move File  
-## 0x20: Copy File
-## 0x21: Get/Set File Flags  
-## 0x22: Rename File  
-## 0x23: Get File Time  
-## 0x24: Get File Date  
-## 0x25: Commit File Data  
+## 0x01: Get/Set Default Disk  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    0 to get, 1 to set`  
+`0x01   1    Drive of default disk (if setting)`
+### Returns
+`Offset Size Contents`  
+`0x00   1    Drive of default disk (if getting)`
+### Info
+Gets or sets the default disk that MicroSYS uses in file operations.
+## 0x02: Set INT Vector  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Interrupt vector to set`  
+`0x01   2    Segment of handler`  
+`0x03   2    Offset of handler`  
+### Returns
+Nothing
+### Info
+Sets an interrupt vector to a different handler.
+## 0x03: Get/Set Date  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    0 to get, 1 to set`  
+`0x01   2    Year (if setting, ex: 0x2025)`  
+`0x03   1    Month (if setting, ex: 0x05)`  
+`0x04   1    Day (if setting, ex: 0x06)`  
+### Returns
+`Offset Size Contents`  
+`0x00   2    Year (if getting)`  
+`0x02   1    Month (if getting)`  
+`0x03   1    Day (if getting)`  
+### Info
+Gets or sets the current date stored in the real-time clock. Uses BCD in 24-hour time (ex: 0x1324 = 1:24PM).
+## 0x04: Get/Set Time  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    0 to get, 1 to set`  
+`0x01   1    Hour (if setting, ex: 0x22)`  
+`0x02   1    Minute (if setting, ex: 0x45)`  
+`0x03   1    Second (if setting, ex: 0x50)`  
+### Returns
+`Offset Size Contents`  
+`0x00   1    Hour (if getting)`  
+`0x01   1    Minute (if getting)`  
+`0x02   1    Second (if getting)`  
+### Info
+Gets or sets the current time stored in the real-time clock. Uses BCD in 24-hour time.
+## 0x05: Get MicroSYS Version  
+## 0x06: Terminate Stay Resident  
+## 0x07: Get Drive Information  
+## 0x08: Get Boot Drive  
+## 0x09: Get Disk Free Space  
+## 0x0a: Load Program  
+## 0x0b: Execute Loaded Program  
+## 0x0c: Get Error Info  
+## 0x0d: Allocate Memory  
+## 0x0e: Free Memory  
+## 0x0f: Resize Memory Allocation  
+## 0x10: Get Exit Code  
+## 0x11: Create File  
+## 0x12: Open File  
+## 0x13: Close File  
+## 0x14: Get/Set File Cursor  
+## 0x15: Read File  
+## 0x16: Write File  
+## 0x17: Append to File  
+## 0x18: Delete File  
+## 0x19: Move File  
+## 0x1a: Copy File
+## 0x1b: Get/Set File Flags  
+## 0x1c: Rename File  
+## 0x1d: Get File Time  
+## 0x1e: Get File Date  
+## 0x1f: Commit File Data  
