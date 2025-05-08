@@ -173,7 +173,7 @@ Returns the exit code of the terminated program.
 `0x01   ...  New current directory (if setting, parameter section size - 1 is the length of this)`  
 ### Returns
 `Offset Size Contents`  
-`0x00   ...  Current directory (if getting, parameter section size is the length of this)
+`0x00   ...  Current directory (if getting, parameter section size is the length of this)`
 ### Info
 Gets or sets the current directory.
 ## 0x11: Create File  
