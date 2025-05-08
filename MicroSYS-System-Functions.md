@@ -131,9 +131,7 @@ None
 None
 ### Info
 Jumps to the loaded program.
-## 0x0c: Reserved
-This function has no use.
-## 0x0d: Allocate Memory  
+## 0x0c: Allocate Memory  
 ### Parameters
 `Offset Size Contents`  
 `0x00   2    Memory to allocate in KB`  
@@ -143,7 +141,7 @@ This function has no use.
 `0x02   2    Allocation ID`
 ### Info
 Allocates memory.
-## 0x0e: Free Memory  
+## 0x0d: Free Memory  
 ### Parameters
 `Offset Size Contents`  
 `0x00   2    Allocation ID`
@@ -151,7 +149,7 @@ Allocates memory.
 None
 ### Info
 Frees a chunk of allocated memory.
-## 0x0f: Resize Memory Allocation  
+## 0x0e: Resize Memory Allocation  
 ### Parameters
 `Offset Size Contents`  
 `0x00   2    Allocation ID`  
@@ -160,7 +158,7 @@ Frees a chunk of allocated memory.
 None
 ### Info
 Changes the size of a memory allocation.
-## 0x10: Get Exit Code  
+## 0x0f: Get Exit Code  
 ### Parameters
 None
 ### Returns
@@ -168,13 +166,32 @@ None
 `0x00   2    Exit code`
 ### Info
 Returns the exit code of the terminated program.
+## 0x10: Get/Set Current Directory
+### Parameters
+`Offset Size Contents`  
+`0x00   1    0 to get, 1 to set`  
+`0x01   ...  New current directory (if setting, parameter section size - 1 is the length of this)`  
+### Returns
+`Offset Size Contents`  
+`0x00   ...  Current directory (if getting, parameter section size is the length of this)
+### Info
+Gets or sets the current directory.
 ## 0x11: Create File  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Attributes`  
+`0x01   ...  File name (parameter section size - 1 is the length of this)`  
+### Returns
+`Offset Size Contents`  
+`0x00   ...  Full path of file (the parameter section size is the length of this)`  
+### Info
+Creates a new file.
 ## 0x12: Open File  
 ## 0x13: Close File  
 ## 0x14: Get/Set File Cursor  
 ## 0x15: Read File  
 ## 0x16: Write File  
-## 0x17: Append to File  
+## 0x17: Append/Delete Block From File  
 ## 0x18: Delete File  
 ## 0x19: Move File  
 ## 0x1a: Copy File
