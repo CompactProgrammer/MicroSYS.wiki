@@ -170,33 +170,129 @@ Returns the exit code of the terminated program.
 ### Parameters
 `Offset Size Contents`  
 `0x00   1    0 to get, 1 to set`  
-`0x01   ...  New current directory (if setting, parameter section size - 1 is the length of this)`  
+`0x01   ...  New current directory`  
 ### Returns
 `Offset Size Contents`  
-`0x00   ...  Current directory (if getting, parameter section size is the length of this)`
+`0x00   ...  Current directory`
 ### Info
 Gets or sets the current directory.
 ## 0x11: Create File  
 ### Parameters
 `Offset Size Contents`  
 `0x00   1    Attributes`  
-`0x01   ...  File name (parameter section size - 1 is the length of this)`  
+`0x01   ...  File name`  
 ### Returns
 `Offset Size Contents`  
-`0x00   ...  Full path of file (the parameter section size is the length of this)`  
+`0x00   ...  Full path of file`  
 ### Info
 Creates a new file.
 ## 0x12: Open File  
+### Parameters
+`Offset Size Contents`  
+`0x00   ...  File name`  
+### Returns
+`Offset Size Contents`  
+`0x00   2    Handle ID`  
+`0x02   ...  Full path of file`  
+### Info
+Opens a file for reading and editing.
 ## 0x13: Close File  
-## 0x14: Get/Set File Cursor  
-## 0x15: Read File  
-## 0x16: Write File  
-## 0x17: Append/Delete Block From File  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Handle ID`  
+### Returns
+None
+### Info
+Closes an opened file.
+## 0x14: Append Blocks to File  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Handle ID`  
+`0x02   2    Blocks to append`  
+`0x04   2    Length of appended data`  
+`0x06   2    Segment of data to append`  
+`0x08   2    Offset of data to append`
+### Returns
+None
+### Info
+Appends a block to an opened file.
+## 0x15: Read Blocks From File  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Handle ID`  
+`0x02   2    Blocks to read`  
+`0x04   2    Starting block`  
+`0x06   2    Segment to put data`  
+`0x08   2    Offset to put data`
+### Returns
+None
+### Info
+Reads blocks from an opened file.
+## 0x16: Write Blocks to File  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Handle ID`  
+`0x02   2    Blocks to write`  
+`0x04   2    Starting block`  
+`0x06   2    Segment of data`  
+`0x08   2    Offset of data`
+### Returns
+None
+### Info
+Writes blocks to an opened file.
+## 0x17: Delete Blocks From File  
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Handle ID`  
+`0x02   2    Blocks to delete`  
+### Returns
+None
+### Info
+Deletes blocks from an opened file.
 ## 0x18: Delete File  
+### Parameters
+`Offset Size Contents`  
+`0x00   ...  Filename`  
+### Returns
+None
+### Info
+Deletes a file.
 ## 0x19: Move File  
-## 0x1a: Copy File
-## 0x1b: Get/Set File Flags  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Length of filename`  
+`0x01   ...  Filename`  
+`...    1    Length of destination directory`  
+`...    ...  Destination directory`  
+### Returns
+`Offset Size Contents`  
+`0x00   ...  Full path of file`
+### Info
+Moves a file to another location.
+## 0x1a: Copy File  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Length of source filename`  
+`0x01   ...  Source filename`  
+`...    1    Length of destination file path`  
+`...    ...  Destination file path`  
+### Returns
+`Offset Size Contents`  
+`0x00   ...  Full path of file`
+### Info
+Copies a file to another location.
+## 0x1b: Get/Set File Attributes  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    0 to get, 1 to set`  
+`0x01   1    New attributes (if setting)`  
+`0x02   ...  Filename`
+### Returns
+`Offset Size Contents`  
+`0x00   1    Attributes (if getting)`
+### Info
+Gets or sets the attributes of a file.
 ## 0x1c: Rename File  
-## 0x1d: Get File Time  
-## 0x1e: Get File Date  
+## 0x1d: Get File Date & Time  
+## 0x1e: Get Filesystem Info    
 ## 0x1f: Commit File Data  
