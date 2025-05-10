@@ -293,6 +293,41 @@ Copies a file to another location.
 ### Info
 Gets or sets the attributes of a file.
 ## 0x1c: Rename File  
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Length of name of file to rename`  
+`0x01   ...  Name of file to rename`  
+`...    1    Length of new filename`  
+`...    ...  New filename`
+### Returns
+`Offset Size Contents`  
+`0x00   ...  Full path of file`
+### Info
+Renames a file.
 ## 0x1d: Get File Date & Time  
-## 0x1e: Get Filesystem Info    
-## 0x1f: Commit File Data  
+### Parameters
+`Offset Size Contents`  
+`0x00   ...  Filename`
+### Returns
+`Offset Size Contents`  
+`0x00   2    Year`  
+`0x02   1    Month`  
+`0x03   1    Day`  
+`0x04   1    Hour`  
+`0x05   1    Minute`  
+`0x06   1    Second`  
+### Info
+Returns the date and time of a file.
+## 0x1e: Get Filesystem Info  
+### Parameters
+None
+### Returns
+`Offset Size Contents`  
+`0x00   1    Filesystem ID`  
+`0x01   1    Sectors per block/cluster`  
+`0x02   2    Bytes per sector`  
+`0x04   2    Sectors in volume`  
+`0x06   2    Reserved`  
+`0x08   8    File system name`  
+### Info
+Returns information about the filesystem.
