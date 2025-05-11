@@ -35,7 +35,9 @@ Creates an entry.
 `Offset Size Contents`  
 `0x00   1    Entry ID`  
 ### Returns
-None
+`Offset Size Contents`  
+`0x00   2    Segment of entry`  
+`0x02   2    Offset of entry`  
 ### Info
 Opens an entry.
 ## 0x03: Close Entry
@@ -55,7 +57,52 @@ None
 ### Info
 Deletes an entry.
 ## 0x05: Get/Set Size of Entry
-## 0x06: Get Segment of Entry
+### Parameters
+`Offset Size Contents`  
+`0x00   1    0 to get, 1 to set`  
+`0x01   1    Entry ID`  
+`0x02   2    New size in KB (if setting)`  
+### Returns
+`Offset Size Contents`  
+`0x00   2    Size in KB (if getting)`
+### Info
+Gets or sets the size of an entry.
+## 0x06: Get Location of Entry
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Entry ID`  
+### Returns
+`Offset Size Contents`  
+`0x00   2    Segment of entry`  
+`0x02   2    Offset of entry`
+### Info
+Returns the location of an entry.
 ## 0x07: Get ID of Most Recently Created Entry
+### Parameters
+None
+### Returns
+`Offset Size Contents`  
+`0x00   1    Entry ID`
+### Info
+Returns the ID of the most recently created entry.
 ## 0x08: List All Entries
+### Parameters
+None
+### Returns
+`Offset Size Contents`  
+`0x00   2    Segment of entry table`  
+`0x02   2    Offset of entry table`  
+### Info
+Returns the location of the entry table.
 ## 0x09: Get/Set Data in Entry
+### Parameters
+`Offset Size Contents`  
+`0x00   1    0 to get, 1 to set`  
+`0x01   2    New segment of data (if setting)`  
+`0x03   2    New offset of data (if setting)`  
+### Returns
+`Offset Size Contents`  
+`0x00   2    Segment of data (if getting)`  
+`0x02   2    Offset of data (in getting)`  
+### Info
+Gets or sets the data of an entry.
