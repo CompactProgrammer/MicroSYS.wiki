@@ -1,4 +1,4 @@
-MicroAPIs help MicroSYS interface with devices like keyboards, graphics cards, and many other devices.
+MicroAPIs help MicroSYS interface with filesystems, devices, software, and more.
 
 ## MicroAPI Structure
 [.API files](https://github.com/CompactProgrammer/MicroSYS/wiki/.API-Files)  
