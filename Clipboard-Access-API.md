@@ -10,10 +10,50 @@ This API provides clipboard functionality, like adding, removing, and making cha
 `0x10  ...  Parameters (varies by function)`
 
 ## 0x00: Initialize Clipboard
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Maximum allowed entries`  
+### Returns
+`Offset Size Contents`  
+`0x00   2    Segment of entry table`  
+`0x02   2    Offset of entry table`
+### Info
+Initializes the clipboard.
 ## 0x01: Create Entry
+### Parameters
+`Offset Size Contents`  
+`0x00   2    Segment of data`  
+`0x02   2    Offset of data`  
+`0x04   2    Size of data`
+### Returns
+`Offset Size Contents`  
+`0x00   1    Entry ID`
+### Info
+Creates an entry.
 ## 0x02: Open Entry
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Entry ID`  
+### Returns
+None
+### Info
+Opens an entry.
 ## 0x03: Close Entry
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Entry ID`  
+### Returns
+None
+### Info
+Closes an entry.
 ## 0x04: Delete Entry
+### Parameters
+`Offset Size Contents`  
+`0x00   1    Entry ID`  
+### Returns
+None
+### Info
+Deletes an entry.
 ## 0x05: Get/Set Size of Entry
 ## 0x06: Get Segment of Entry
 ## 0x07: Get ID of Most Recently Created Entry
