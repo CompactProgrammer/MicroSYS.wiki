@@ -98,8 +98,9 @@ Returns the location of the entry table.
 ### Parameters
 `Offset Size Contents`  
 `0x00   1    0 to get, 1 to set`  
-`0x01   2    New segment of data (if setting)`  
-`0x03   2    New offset of data (if setting)`  
+`0x01   1    Entry ID
+`0x02   2    New segment of data (if setting)`  
+`0x04   2    New offset of data (if setting)`  
 ### Returns
 `Offset Size Contents`  
 `0x00   2    Segment of data (if getting)`  
