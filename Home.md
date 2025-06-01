@@ -14,6 +14,6 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 * Video: EGA or compatible
 
 ## Planned Features
-* Support for FAT filesystems
+* Support for more filesystems
 * More APIs
 * Support for more devices
