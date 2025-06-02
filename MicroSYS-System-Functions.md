@@ -1,6 +1,6 @@
 This is a list of functions built in to the system.
 
-There are two ways to call system functions. The first is to make a call header and call INT 0x20, and the other is to put the function in AX, put a pointer to the parameters in ES:SI, and call INT 0x21. Both ways return the same data.
+To call this function, first make the call header and put the pointer in ES:SI, and execute `call 0x8000`.
 
 ## API Call Header
 `Start Size Contents`  
