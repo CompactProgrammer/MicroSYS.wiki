@@ -1,6 +1,6 @@
 To call a MicroAPI function, you must:
 1. Put a pointer to the API call header in DS:SI
-2. Execute `call 0x4000`
+2. Call `INT 0x4f`
 3. A pointer to the API return header is in DS:SI when the function returns
 
 ## API Call Header
