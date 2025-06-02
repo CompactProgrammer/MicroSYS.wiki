@@ -6,6 +6,6 @@
 `0x07800 2K   Bootloader`  
 `0x08000 16K  Used by system`  
 `0x0c000 16K  MicroSYS shell`  
-`0x10000 320K Program and API area`  
-`0x60000 256K Video double buffer`  
+`0x10000 384K Program and API area`  
+`0x70000 192K Video double buffer`  
 `0xa0000 384K Video memory & BIOS`  
