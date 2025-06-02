@@ -1,6 +1,6 @@
 This is a list of functions built in to the system.
 
-To call this function, first make the call header and put the pointer in ES:SI, and execute `call 0x4000`.
+To call these functions, first make the call header and put the pointer in ES:SI, and execute `call 0x4000`.
 
 ## API Call Header
 `Start Size Contents`  
