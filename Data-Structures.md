@@ -5,5 +5,5 @@
 [General Memory Map](https://github.com/CompactProgrammer/MicroSYS/wiki/General-Memory-Map)  
 
 ## Miscellaneous Structures 
-[[Device Drivers](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Drivers)]  
+[Device Drivers](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Drivers)  
 [List of Interrupts](https://github.com/CompactProgrammer/MicroSYS/wiki/List-of-Interrupts)
