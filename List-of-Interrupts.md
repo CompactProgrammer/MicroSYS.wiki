@@ -13,6 +13,8 @@ This is the list of interrupts available to the user.
 `0x19     Reboot`  
 `0x1a     Timer services`  
 `0x1b-1f  Misc. services and pointers`  
-`0x20     API access`  
-`0x21     Quick access to system API`  
-`0x22-ff  General-purpose`
+`0x20-3f  General-purpose`  
+`0x40     MicroSYS functions`  
+`0x41-4e  Reserved for MicroSYS
+`0x4f     Device driver access`  
+`0x50-ff  General-purpose`
