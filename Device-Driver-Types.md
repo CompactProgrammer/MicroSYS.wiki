@@ -1,4 +1,4 @@
 ## Character Devices
-A character device MicroAPI is designed to transfer data one byte at a time, like for a serial port or a console. These device have API IDs like 'CON', 'SERIAL' and 'CLOCK'. Since character devices only have one ID, their APIs can only support one device.
+A character device MicroAPI is designed to transfer data one byte at a time, like for a serial port or a console. These device have API IDs like 'CONSOLE', 'SERIAL' and 'CLOCK'. Since character devices only have one ID, their APIs can only support one device.
 ## Drive Devices
 A drive device MicroAPI is designed to interface with the disk drives on the system. They transfer data multiple bytes at a time, like for writing a sector to disk. They don't have API IDs, and can't be used directly. They are mapped by drive numbers 00, 01, 02, all the way to FF. Drive device MicroAPIs can support multiple drives, since they don't use an API ID. For example, a single drive device can control drives 00, 01, 02, and 03.
