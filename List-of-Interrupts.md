@@ -8,7 +8,7 @@ This is the list of interrupts available to the user.
 `0x13     Disk services`  
 `0x14     Serial port services`  
 `0x15     Misc. services`  
-`0x16     Quick access to keyboard API`  
+`0x16     Keyboard services`  
 `0x17-18  Reserved`  
 `0x19     Reboot`  
 `0x1a     Timer services`  
