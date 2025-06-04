@@ -1,7 +1,18 @@
 This is a list of all the commands that a device driver has.
 
-# Character Device
-## 0x00: Initialize device
-### Parameters
-### Returns
-### Information
+`Word    Command`  
+`0x0000  Initialize`  
+`0x0001  Check for media (drive only)`  
+`0x0002  Get filesystem information (drive only)`  
+`0x0003  Input/read`  
+`0x0004  No-wait input (character only)`  
+`0x0005  Get input status (character only)`  
+`0x0006  Flush input buffer (character only)`  
+`0x0007  Control input (if supported)`  
+`0x0008  Output/write`  
+`0x0009  Output/write with verify`  
+`0x000a  Get output status (character only)`  
+`0x000b  Flush output buffer (character only)`  
+`0x000c  Control output (if supported)`  
+`0x000d  Open file (drive only)`  
+`0x000e  Close (drive only)`  
