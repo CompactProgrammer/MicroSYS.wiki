@@ -3,6 +3,7 @@ This is a list of functions built in to the system.
 To call these functions, put the function number in AH, put the parameters in the registers, and call `INT 0x40`.
 
 ## 0x00: Terminate  
+# Expects
 ## 0x01: Get/Set Default Disk  
 ## 0x02: Set INT Vector  
 ## 0x03: Get MicroSYS Version  
