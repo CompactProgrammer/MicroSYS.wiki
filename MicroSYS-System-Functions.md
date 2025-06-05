@@ -25,7 +25,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Nothing`  
 ### Info
 `Sets the default disk used in file operations`  
-## 0x02: Set INT Vector  
+## 0x03: Set INT Vector  
 ### Expects
 `AH     0x00`  
 `AL     INT vector`  
@@ -35,7 +35,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Nothing`  
 ### Info
 `Sets the handler for an interrupt vector`  
-## 0x03: Get MicroSYS Version  
+## 0x04: Get MicroSYS Version  
 ### Expects
 `AH     0x00`  
 ### Returns
@@ -43,7 +43,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `AL     Minor number`  
 ### Info
 `Returns the MicroSYS version`  
-## 0x04: Terminate Stay Resident  
+## 0x05: Terminate Stay Resident  
 ### Expects
 `AH     0x00`  
 `BX     Exit code`  
@@ -52,7 +52,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Nothing`  
 ### Info
 `Terminates the current running program but keeps some memory resident`  
-## 0x05: Get Drive Information  
+## 0x06: Get Drive Information  
 ### Expects
 `AH     0x00`  
 `AL     Drive number`  
@@ -63,14 +63,14 @@ To call these functions, put the function number in AH, put the parameters in th
 `DX     Sectors preceding drive`  
 ### Info
 `Returns information about the drive`  
-## 0x06: Get Boot Drive  
+## 0x07: Get Boot Drive  
 ### Expects
 `AH     0x00`  
 ### Returns
 `AL     Boot drive`  
 ### Info
 `Returns the drive that MicroSYS started up from`  
-## 0x07: Get Drive Free Clusters  
+## 0x08: Get Drive Free Clusters  
 ### Expects
 `AH     0x00`  
 `AL     Drive`  
@@ -78,29 +78,192 @@ To call these functions, put the function number in AH, put the parameters in th
 `AX     Free clusters`  
 ### Info
 `Returns the number of free clusters in a drive`  
-## 0x08: Load and Execute Program  
+## 0x09: Load and Execute Program  
 ### Expects
 `AH     0x00`  
-`ES:SI  Filename`  
+`ES:SI  Pointer to filename`  
 ### Returns
 `Nothing`  
 ### Info
-`Terminates the current running program and returns to the parent program`  
-## 0x09: Allocate Memory  
-## 0x0a: Free Memory  
-## 0x0b: Resize Memory Allocation  
-## 0x0c: Get Exit Code  
-## 0x1d: Get Current Directory  
-## 0x1e: Set Current Directory  
-## 0x1e: Create File  
-## 0x1f: Open File  
-## 0x10: Close File  
-## 0x11: Read Blocks From File  
-## 0x12: Write Blocks to File  
-## 0x13: Delete File  
-## 0x14: Move File  
-## 0x15: Copy File  
-## 0x16: Get File Attributes  
-## 0x17: Set File Attributes  
-## 0x17: Rename File  
-## 0x18: Get File Information  
+`Loads and executes a program`  
+## 0x0a: Allocate Memory  
+### Expects
+`AH     0x01`  
+`BX     Starting segment of allocation`  
+`CX     Size of allocation (in 16-byte paragraphs)`  
+### Returns
+`Nothing`  
+### Info
+`Allocates memory`  
+## 0x0b: Free Memory  
+### Expects
+`AH     0x01`  
+`BX     Starting segment of allocation`  
+### Returns
+`Nothing`  
+### Info
+`Frees a memory allocation`  
+## 0x0c: Resize Memory Allocation  
+### Expects
+`AH     0x01`  
+`BX     Starting segment of allocation`  
+`CX     Size of allocation (in 16-byte paragraphs)`  
+### Returns
+`Nothing`  
+### Info
+`Resizes a memory allocation`  
+## 0x0d: Get Exit Code  
+### Expects
+`AH     0x00`  
+### Returns
+`AX     Exit code`  
+### Info
+`Returns the exit code of the most recent terminated program`  
+## 0x0e: Get Current Directory  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to buffer`  
+### Returns
+`ES:SI  Pointer to current directory path`  
+### Info
+`Returns the current directory`  
+## 0x0f: Set Current Directory  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to new directory path`  
+### Returns
+`Nothing`  
+### Info
+`Sets the current directory`  
+## 0x10: Create File  
+### Expects
+`AH     0x00`  
+`AL     File attributes`  
+`ES:SI  Pointer to filename`  
+### Returns
+`Nothing`  
+### Info
+`Creates a new file`  
+## 0x11: Open File  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+### Returns
+`AX     Opened file ID`  
+### Info
+`Opens a file`  
+## 0x12: Close File  
+### Expects
+`AH     0x00`  
+`BX     Opened file ID`  
+### Returns
+`Nothing`  
+### Info
+`Closes a file`  
+## 0x13: Read Clusters From File  
+### Expects
+`AH     0x00`  
+`BX     Opened file ID`  
+`CX     Clusters to read`  
+`ES:SI  Pointer to buffer`  
+### Returns
+`ES:SI  Pointer to clusters`  
+### Info
+`Reads clusters from a file`  
+## 0x14: Write Clusters to File  
+### Expects
+`AH     0x00`  
+`BX     Opened file ID`  
+`CX     Clusters to write`  
+`ES:SI  Pointer to buffer`  
+### Returns
+`Nothing`  
+### Info
+`Writes clusters to a file`  
+## 0x15: Delete File  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+### Returns
+`Nothing`  
+### Info
+`Deletes a file`  
+## 0x16: Move File  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+`DS:DI  Pointer to directory path to move file to`  
+### Returns
+`Nothing`  
+### Info
+`Moves a file from one location to another`  
+## 0x17: Copy File  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+`DS:DI  Pointer to directory path to copy file to`  
+### Returns
+`Nothing`  
+### Info
+`Copies a file from one location to another`  
+## 0x18: Get File Attributes  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+### Returns
+`AL     Attributes`  
+### Info
+`Returns the attributes of a file`  
+## 0x19: Set File Attributes  
+### Expects
+`AH     0x00`  
+`AL     New attributes`  
+`ES:SI  Pointer to filename`  
+### Returns
+### Info
+`Sets the attributes of a file`  
+## 0x1a: Rename File  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+`DS:DI  Pointer to new filename`  
+### Returns
+`Nothing`  
+### Info
+`Renames a file`  
+## 0x1b: Get File Size  
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+### Returns
+`DX:AX  Size of file`  
+### Info
+`Returns the size of a file`  
+## 0x1c: Get File Creation Time and Date
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+### Returns
+`AH     Hour`  
+`AL     Minute`  
+`BH     Second`  
+`CH     Day`  
+`CL     Month`  
+`DH     Century`  
+`DL     Year`  
+### Info
+`Returns the creation date and time of a file`  
+## 0x1d: Get File Modification Time and Date
+### Expects
+`AH     0x00`  
+`ES:SI  Pointer to filename`  
+### Returns
+`AH     Hour`  
+`AL     Minute`  
+`BH     Second`  
+`CH     Day`  
+`CL     Month`  
+`DH     Century`  
+`DL     Year`  
+### Info
+`Returns the modification date and time of a file`  
