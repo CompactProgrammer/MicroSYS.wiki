@@ -15,4 +15,4 @@ This is a list of all the commands that a device driver has.
 `0x000b  Flush output buffer (character only)`  
 `0x000c  Control output (if supported)`  
 `0x000d  Open file (drive only)`  
-`0x000e  Close (drive only)`  
+`0x000e  Close file (drive only)`  
