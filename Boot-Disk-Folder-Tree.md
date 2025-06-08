@@ -3,6 +3,7 @@
 `MICROSYS  <DIR>`  
 `  BACKUP    .APP`  
 `  CONFIG    .SYS`  
+`  PS2PORT   .DEV`  
 `APPS      <DIR>`  
 `  CALC      .APP`  
 `  CALENDAR  .APP`  
