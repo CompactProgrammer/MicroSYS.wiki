@@ -1,7 +1,7 @@
 This is a list of all the commands that a device driver has.
 
 `Word    Command`  
-`0x0000  Initialize`  
+`0x0000  Initialize (only called when the driver is loaded)`  
 `0x0001  Check for media (drive only)`  
 `0x0002  Build FSINFO block (drive only)`  
 `0x0003  Input/read`  
