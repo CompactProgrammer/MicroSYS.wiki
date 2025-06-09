@@ -1,7 +1,6 @@
 `BOOT      .SYS`  
 `KERNEL    .SYS`  
 `MICROSYS  <DIR>`  
-`  BACKUP    .APP`  
 `  CONFIG    .SYS`  
 `  KEYBRD    .SYS`  
 `APPS      <DIR>`  
