@@ -8,9 +8,8 @@ The device driver header starts at the beginning of the file.
 `0x07   1    Number of drives supported (for drive devices, set to 0x00 for character devices)`  
 `0x08   2    Offset of load routine`  
 `0x0a   2    Offset of execute routine`  
-`0x0c   2    Memory required (in 16-byte paragraphs, 0x1800 = 0x18000)`  
-`0x10   8    Driver ID (8-character ASCII string used by character devices, set to all spaces for drive devices)`  
-`0x18   8    Reserved`
+`0x0c   12   Reserved`  
+`0x18   8    Driver ID (8-character ASCII string used by character devices, set to all spaces for drive devices)`
 ### Driver Flags
 `Bit  Flag`  
 `0    Supports control I/O`  
