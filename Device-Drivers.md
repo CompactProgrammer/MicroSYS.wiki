@@ -1,7 +1,7 @@
 Device drivers help MicroSYS interface with devices like disk drives, serial ports, consoles, etc.
 
 ## Device Driver Structure
-[.DEV files](https://github.com/CompactProgrammer/MicroSYS/wiki/.DEV-Files)  
+[Driver files](https://github.com/CompactProgrammer/MicroSYS/wiki/Driver-Files)  
 [Calling a command](https://github.com/CompactProgrammer/MicroSYS/wiki/Calling-a-Driver-Command)  
 [Error codes](https://github.com/CompactProgrammer/MicroSYS/wiki/Driver-Error-Codes)  
 [Drive driver types](https://github.com/CompactProgrammer/MicroSYS/wiki/Device-Driver-Types)  
