@@ -3,7 +3,7 @@
 `MICROSYS  <DIR>`  
 `  BACKUP    .APP`  
 `  CONFIG    .SYS`  
-`  KEYB      .DEV`  
+`  KEYBRD    .SYS`  
 `APPS      <DIR>`  
 `  CALC      .APP`  
 `  CALENDAR  .APP`  
@@ -11,4 +11,4 @@
 `  DISKMAN   .APP`  
 `  PAINT     .APP`  
 `  SHELL     .APP`  
-`  TEXTEDIT  .APP`  
+`  TXTEDIT   .APP`  
