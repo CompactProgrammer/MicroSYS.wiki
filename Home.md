@@ -5,7 +5,7 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 * Text user interface shell
 * Entirely 16-bit
 * Lightweight
-* Supports ISO 9660
+* Supports multiple filesystems
 
 ## Minimum Requirements
 * Processor: Intel 186 or compatible
@@ -15,5 +15,5 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 
 ## Planned Features
 * Support for more filesystems
-* More APIs
+* More applications
 * Support for more devices
