@@ -1,4 +1,4 @@
-## Device driver Header
+## Device Driver Header
 The device driver header starts at the beginning of the file.  
 `Offset Size Contents`  
 `0x00   2    Signature (0xd146)`  
