@@ -9,7 +9,7 @@ The device driver header starts at the beginning of the file.
 `0x08   2    Offset of execute routine`  
 `0x0a   2    Relocatable segment (set by MicroSYS, code and data in same segment)`  
 `0x0c   4    Reserved`  
-`0x10   8    Driver ID (8-character ASCII string padded with spaces used by character devices, set to all spaces for drive devices)`
+`0x10   8    Driver ID (ASCII string padded with spaces used by character devices, set to all spaces for drive devices)`
 ### Driver Flags
 `Bit  Flag`  
 `0    Supports control I/O`  
