@@ -4,7 +4,7 @@ The device driver header starts at the beginning of the file.
 `0x00   2    Signature (0xd146)`  
 `0x02   2    Segment of next header (set by MicroSYS)`  
 `0x04   1    Driver flags`   
-`0x05   1    Number of drives supported (for drive devices, set to 0x00 for character devices)`  
+`0x05   1    Number of drives supported (drive devices, set to 0x00 for character devices)`  
 `0x06   2    Offset of load routine`  
 `0x08   2    Offset of execute routine`  
 `0x0a   2    Relocatable segment (set by MicroSYS, code and data in same segment)`  
