@@ -1,7 +1,7 @@
 To call a device driver function, you must:
-1. Put a pointer to the driver call header in DS:SI
+1. Put a pointer to the driver call header in `DS:SI`
 2. Call `INT 0x4f`
-3. A pointer to the driver return header is in DS:SI when the function returns
+3. A pointer to the driver return header is in `ES:DI` when the function returns
 
 ## Driver Call Header
 The driver call header contains the driver to use, function of the driver, and parameters of the function.  
