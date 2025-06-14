@@ -4,10 +4,9 @@ When MicroSYS starts up, it looks in the MICROSYS directory for this file.
 
 ## Structure
 `Offset Size Contents`  
-`0x0000 1    Country ID`  
-`0x0001 1    Maximum allowed opened files`  
-`0x0002 2    Size of stack`  
-`0x0004 28   Reserved`  
+`0x0000 1    Maximum allowed opened files`  
+`0x0001 2    Size of stack`  
+`0x0003 29   Reserved`  
 `0x0020 64   Drivers to install`  
 
 ### Drivers To Install
