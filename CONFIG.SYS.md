@@ -10,5 +10,8 @@ When MicroSYS starts up, it looks in the MICROSYS directory for this file.
 `SHELL <path>     Sets the program to use as the shell`  
 
 ## Example
-`a  
-b`
+`MAXFILES 10`  
+`STACK 2048`  
+`SHELL DIR\SHELL.APP`  
+`DRIVER 00\DRIVER1.SYS`  
+`DRIVER 00\DRIVER2.SYS`  
