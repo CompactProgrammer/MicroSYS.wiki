@@ -10,9 +10,9 @@ This is a list of all the commands that a device driver has.
 `0x0006  Flush input buffer (character only)`  
 `0x0007  Control input (if supported)`  
 `0x0008  Output/write`  
-`0x0009  Output/write with verify`  
+`0x0009  Output/write with verify (if supported)`  
 `0x000a  Get output status (character only)`  
 `0x000b  Flush output buffer (character only)`  
 `0x000c  Control output (if supported)`  
-`0x000d  Open file (drive only)`  
-`0x000e  Close file (drive only)`  
+`0x000d  Opened file (drive only)`  
+`0x000e  Closed file (drive only)`  
