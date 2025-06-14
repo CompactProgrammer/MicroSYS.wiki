@@ -8,3 +8,7 @@ When MicroSYS starts up, it looks in the MICROSYS directory for this file.
 `MAXFILES <files> Sets the maximum allowed opened files`  
 `DRIVER <path>    Installs a driver`  
 `SHELL <path>     Sets the program to use as the shell`  
+
+## Example
+`a  
+b`
