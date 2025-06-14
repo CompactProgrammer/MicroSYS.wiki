@@ -16,7 +16,8 @@ The device driver header starts at the beginning of the file.
 `1    Removable media (only applies to drive devices)`  
 `2    Supports reading`  
 `3    Supports writing`  
-`4-7 Reserved`  
+`4    Supports verify`  
+`5-7  Reserved`  
 ## To Make a Driver
 * Create a file with the .SYS extension
 * Add the driver signature and fill out the driver header
