@@ -1,5 +1,5 @@
 Below is a list of error codes that can be returned by a device driver.  
-`Word     Error`  
+`Byte     Error`  
 `0x00     No error`  
 `0x01     Driver not found`  
 `0x02     Invalid function`  
