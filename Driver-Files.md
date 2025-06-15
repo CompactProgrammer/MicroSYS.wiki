@@ -7,7 +7,9 @@ The device driver header starts at the beginning of the file.
 `0x03   1    Number of drives supported (drive devices, set to 0x00 for character devices)`  
 `0x04   2    Offset of load routine`  
 `0x06   2    Offset of execute routine`  
-`0x08   8    Driver ID (ASCII string padded with spaces used by character devices, set to all spaces for drive devices)`
+`0x08   2    Relocatable segment of driver (MicroSYS sets this, code and data in same segment)`  
+`0x0a   2    Memory required by driver in 16-byte paragraphs (0x1234 = 0x12340)`  
+`0x0c   8    Driver ID (ASCII string padded with spaces used by character devices, set to all spaces for drive devices)`
 ### Driver Flags
 `Bit  Flag`  
 `0    Supports control I/O`  
