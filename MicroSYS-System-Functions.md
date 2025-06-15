@@ -19,7 +19,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Returns the default disk used in file operations`  
 ## 0x02: Set Default Disk  
 ### Expects
-`AH     0x00`  
+`AH     0x02`  
 `AL     Default disk`  
 ### Returns
 `Nothing`  
@@ -27,7 +27,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Sets the default disk used in file operations`  
 ## 0x03: Set INT Vector  
 ### Expects
-`AH     0x00`  
+`AH     0x03`  
 `AL     INT vector`  
 `BX     Handler segment`  
 `CX     Handler offset`  
@@ -37,7 +37,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Sets the handler for an interrupt vector`  
 ## 0x04: Get MicroSYS Version  
 ### Expects
-`AH     0x00`  
+`AH     0x04`  
 ### Returns
 `AH     Major number`  
 `AL     Minor number`  
@@ -45,7 +45,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Returns the MicroSYS version (in ASCII)`  
 ## 0x05: Terminate Stay Resident  
 ### Expects
-`AH     0x00`  
+`AH     0x05`  
 `BX     Exit code`  
 `CX     Memory to keep resident (in 16-byte paragraphs, 0x1800 = 0x18000)`  
 ### Returns
@@ -54,7 +54,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Terminates the current running program but keeps some memory resident`  
 ## 0x06: Get Drive Information  
 ### Expects
-`AH     0x00`  
+`AH     0x06`  
 `AL     Drive number`  
 ### Returns
 `AX     Number of clusters in drive`  
@@ -65,14 +65,14 @@ To call these functions, put the function number in AH, put the parameters in th
 `Returns information about the drive`  
 ## 0x07: Get Boot Drive  
 ### Expects
-`AH     0x00`  
+`AH     0x07`  
 ### Returns
 `AL     Boot drive`  
 ### Info
 `Returns the drive that MicroSYS started up from`  
 ## 0x08: Get Drive Free Clusters  
 ### Expects
-`AH     0x00`  
+`AH     0x08`  
 `AL     Drive`  
 ### Returns
 `AX     Free clusters`  
@@ -80,7 +80,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Returns the number of free clusters in a drive`  
 ## 0x09: Load and Execute Program  
 ### Expects
-`AH     0x00`  
+`AH     0x09`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `Nothing`  
@@ -88,7 +88,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Loads and executes a program`  
 ## 0x0a: Allocate Memory  
 ### Expects
-`AH     0x01`  
+`AH     0x0a`  
 `BX     Starting segment of allocation`  
 `CX     Size of allocation (in 16-byte paragraphs)`  
 ### Returns
@@ -97,7 +97,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Allocates memory`  
 ## 0x0b: Free Memory  
 ### Expects
-`AH     0x01`  
+`AH     0x0b`  
 `BX     Starting segment of allocation`  
 ### Returns
 `Nothing`  
@@ -105,7 +105,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Frees a memory allocation`  
 ## 0x0c: Resize Memory Allocation  
 ### Expects
-`AH     0x01`  
+`AH     0x0c`  
 `BX     Starting segment of allocation`  
 `CX     Size of allocation (in 16-byte paragraphs)`  
 ### Returns
@@ -114,14 +114,14 @@ To call these functions, put the function number in AH, put the parameters in th
 `Resizes a memory allocation`  
 ## 0x0d: Get Exit Code  
 ### Expects
-`AH     0x00`  
+`AH     0x0d`  
 ### Returns
 `AX     Exit code`  
 ### Info
 `Returns the exit code of the most recent terminated program`  
 ## 0x0e: Get Current Directory  
 ### Expects
-`AH     0x00`  
+`AH     0x0e`  
 `ES:SI  Pointer to buffer`  
 ### Returns
 `ES:SI  Pointer to current directory path`  
@@ -129,7 +129,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Returns the current directory`  
 ## 0x0f: Set Current Directory  
 ### Expects
-`AH     0x00`  
+`AH     0x0f`  
 `ES:SI  Pointer to new directory path`  
 ### Returns
 `Nothing`  
@@ -137,7 +137,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Sets the current directory`  
 ## 0x10: Create File  
 ### Expects
-`AH     0x00`  
+`AH     0x10`  
 `AL     File attributes`  
 `ES:SI  Pointer to filename`  
 ### Returns
@@ -146,7 +146,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Creates a new file`  
 ## 0x11: Open File  
 ### Expects
-`AH     0x00`  
+`AH     0x11`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `AX     Opened file ID`  
@@ -154,7 +154,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Opens a file`  
 ## 0x12: Close File  
 ### Expects
-`AH     0x00`  
+`AH     0x12`  
 `BX     Opened file ID`  
 ### Returns
 `Nothing`  
@@ -162,7 +162,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Closes a file`  
 ## 0x13: Read Clusters From File  
 ### Expects
-`AH     0x00`  
+`AH     0x13`  
 `BX     Opened file ID`  
 `CX     Clusters to read`  
 `ES:SI  Pointer to buffer`  
@@ -172,7 +172,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Reads clusters from a file`  
 ## 0x14: Write Clusters to File  
 ### Expects
-`AH     0x00`  
+`AH     0x14`  
 `BX     Opened file ID`  
 `CX     Clusters to write`  
 `ES:SI  Pointer to buffer`  
@@ -182,7 +182,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Writes clusters to a file`  
 ## 0x15: Delete File  
 ### Expects
-`AH     0x00`  
+`AH     0x15`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `Nothing`  
@@ -190,7 +190,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Deletes a file`  
 ## 0x16: Move File  
 ### Expects
-`AH     0x00`  
+`AH     0x16`  
 `ES:SI  Pointer to filename`  
 `DS:DI  Pointer to directory path to move file to`  
 ### Returns
@@ -199,7 +199,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Moves a file from one location to another`  
 ## 0x17: Copy File  
 ### Expects
-`AH     0x00`  
+`AH     0x17`  
 `ES:SI  Pointer to filename`  
 `DS:DI  Pointer to directory path to copy file to`  
 ### Returns
@@ -208,7 +208,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Copies a file from one location to another`  
 ## 0x18: Get File Attributes  
 ### Expects
-`AH     0x00`  
+`AH     0x18`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `AL     Attributes`  
@@ -216,7 +216,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Returns the attributes of a file`  
 ## 0x19: Set File Attributes  
 ### Expects
-`AH     0x00`  
+`AH     0x19`  
 `AL     New attributes`  
 `ES:SI  Pointer to filename`  
 ### Returns
@@ -224,7 +224,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Sets the attributes of a file`  
 ## 0x1a: Rename File  
 ### Expects
-`AH     0x00`  
+`AH     0x1a`  
 `ES:SI  Pointer to filename`  
 `DS:DI  Pointer to new filename`  
 ### Returns
@@ -233,7 +233,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Renames a file`  
 ## 0x1b: Get File Size  
 ### Expects
-`AH     0x00`  
+`AH     0x1b`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `DX:AX  Size of file`  
@@ -241,7 +241,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Returns the size of a file`  
 ## 0x1c: Get File Creation Time and Date
 ### Expects
-`AH     0x00`  
+`AH     0x1c`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `AH     Hour`  
@@ -255,7 +255,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `Returns the creation date and time of a file`  
 ## 0x1d: Get File Modification Time and Date
 ### Expects
-`AH     0x00`  
+`AH     0x1d`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `AH     Hour`  
