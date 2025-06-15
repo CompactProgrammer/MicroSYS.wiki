@@ -19,4 +19,4 @@ This is be the state that the registers should be in on return.
 `DS:SI Pointer to buffer (drive devices & I/O control)`  
 
 ## Pointer To Buffer
-If the pointer to the buffer isn't needed for a command (ex:
+If the pointer to the buffer isn't needed for a command (example: check for media), you won't need the buffer.
