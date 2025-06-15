@@ -8,4 +8,5 @@ Below is a list of error codes that can be returned by a device driver.
 `0x05     Device not ready (read)`  
 `0x06     Device not ready (write)`  
 `0x07     Unknown error`  
+`0x08     FSINFO block couldn't be built`  
 `0x80-ff  Driver specific error`  
