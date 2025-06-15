@@ -1,12 +1,12 @@
 Below is a list of error codes that can be returned by a device driver.  
-`Word    Error`  
-`0x0000  No error`  
-`0x0001  Driver not found`  
-`0x0002  Invalid function`  
-`0x0003  Invalid call header`  
-`0x0004  Write protect violation`  
-`0x0005  Device not ready (read)`  
-`0x0006  Device not ready (write)`  
-`0x0007  Unknown error`  
-`0x0008  Invalid return header`  
-`0xff..  Driver specific error (High byte is 0xff, low byte is the error code)`  
+`Word     Error`  
+`0x00     No error`  
+`0x01     Driver not found`  
+`0x02     Invalid function`  
+`0x03     Invalid call header`  
+`0x04     Write protect violation`  
+`0x05     Device not ready (read)`  
+`0x06     Device not ready (write)`  
+`0x07     Unknown error`  
+`0x08     Invalid return header`  
+`0x80-ff  Driver specific error`  
