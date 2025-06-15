@@ -28,7 +28,7 @@ The length of the filesystem specific info for FAT is 13.
 `0x0007 2    Sectors per FAT`  
 `0x0009 4    Volume serial number`  
 ### ISO 9660
-The length of the filesystem specific info for ISO 9660 is 20.
+The length of the filesystem specific info for ISO 9660 is 20.  
 `Offset Size Contents`  
 `0x0000 2    Total disks in volume set`  
 `0x0002 2    Number of disk in volume set`  
