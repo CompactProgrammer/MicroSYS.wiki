@@ -42,7 +42,7 @@ To call these functions, put the function number in AH, put the parameters in th
 `AH     Major number`  
 `AL     Minor number`  
 ### Info
-`Returns the MicroSYS version`  
+`Returns the MicroSYS version (in ASCII)`  
 ## 0x05: Terminate Stay Resident  
 ### Expects
 `AH     0x00`  
