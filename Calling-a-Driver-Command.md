@@ -1,25 +1,20 @@
 To call a device driver function, you must:
-1. Put a pointer to the driver call header in `DS:SI`
+1. Fill out the registers how they should be on calling a command.
 2. Call `INT 0x4f`
-3. A pointer to the driver return header is in `DS:SI` when the function returns
+3. The registers should be how they are on return.
 
-## Driver Call Header
-The driver call header contains the driver to use, function of the driver, and parameters of the function.  
-`Start Size Contents`  
-`0x00  1    Length of header`  
-`0x01  1    Reserved`  
-`0x02  8    Driver ID`  
-`0x0a  2    Driver command`  
-`0x0c  4    Reserved`  
-`0x10  ...  Parameters (the structure varies by driver and function)`
+## Registers on Call
+This is the state that the registers should be in when calling a command.  
+`Reg   Contents`  
+`AH    Command`  
+`AL    Character to send (character devices)`  
+`BX    Driver ID`  
+`DS:SI Pointer to buffer (drive devices & I/O control)`  
 
-## Driver Return Header
-The driver return header contains information on errors and returned data.  
-`Start Size Contents`  
-`0x00  1    Length of header`  
-`0x01  1    Reserved`  
-`0x02  8    Driver ID`  
-`0x0a  2    Driver command`  
-`0x0c  2    Error code`  
-`0x0e  2    Reserved`  
-`0x10  ...  Returned data (the structure varies by driver and function)`
+## Registers on Return
+This is be the state that the registers should be in on return.  
+`Reg   Contents`  
+`AH    Error code`  
+`AL    Returned character (character devices)`  
+`BX    Driver ID`  
+`DS:SI Pointer to buffer (drive devices & I/O control)`  
