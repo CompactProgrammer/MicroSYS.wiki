@@ -1,15 +1,13 @@
 ## Device Driver Header
 The device driver header starts at the beginning of the file.  
 `Offset Size Contents`  
-`0x00   2    Signature (0xd146)`  
-`0x02   2    Segment of next header (set by MicroSYS)`  
-`0x04   1    Driver flags`   
-`0x05   1    Number of drives supported (drive devices, set to 0x00 for character devices)`  
-`0x06   2    Offset of load routine`  
-`0x08   2    Offset of execute routine`  
-`0x0a   2    Relocatable segment (set by MicroSYS, code and data in same segment)`  
-`0x0c   4    Reserved`  
-`0x10   8    Driver ID (ASCII string padded with spaces used by character devices, set to all spaces for drive devices)`
+`0x00   1    Signature (0xde)`  
+`0x01   1    Length of driver header`  
+`0x02   1    Driver flags`   
+`0x03   1    Number of drives supported (drive devices, set to 0x00 for character devices)`  
+`0x04   2    Offset of load routine`  
+`0x06   2    Offset of execute routine`  
+`0x08   8    Driver ID (ASCII string padded with spaces used by character devices, set to all spaces for drive devices)`
 ### Driver Flags
 `Bit  Flag`  
 `0    Supports control I/O`  
