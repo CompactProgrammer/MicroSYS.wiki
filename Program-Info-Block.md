@@ -1,0 +1,11 @@
+The program info block is used to store the state of a program. It is always the first 256 bytes of the program segment.
+
+## Structure
+`Offset Size Contents`  
+`0x0000 2    Reserved`  
+`0x0002 2    Size of memory allocated to program in 16-byte paragraphs (0x1234 = 0x12340)`  
+`0x0004 2    Segment of parent program`  
+`0x0006 16   Opened file table`  
+`0x0016 106  Reserved`  
+`0x0080 1    Length of command line arguments`  
+`0x0081 127  Command line arguments`  
