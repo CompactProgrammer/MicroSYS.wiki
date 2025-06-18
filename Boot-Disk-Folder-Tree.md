@@ -2,8 +2,8 @@
 `KERNEL    .SYS`  
 `MICROSYS  <DIR>`  
 `  CONFIG    .SYS`  
-`  KEYBRD    .SYS`  
 `  CMDPRMPT  .APP`  
+`  KEYBRD    .SYS`  
 `APPS      <DIR>`  
 `  CALC      .APP`  
 `  CALENDAR  .APP`  
