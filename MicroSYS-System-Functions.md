@@ -183,9 +183,9 @@ Nothing
 `0x01   Set pointer to current location + CX`  
 `0x02   Set pointer to current location - CX`  
 `0x03   Set pointer to end of file - CX`  
-## 0x13: Read From File  
+## 0x15: Read From File  
 ### Expects
-`AH     0x13`  
+`AH     0x15`  
 `BX     Opened file ID`  
 `CX     Bytes to read`  
 `ES:SI  Pointer to buffer`  
@@ -193,9 +193,9 @@ Nothing
 `ES:SI  Pointer to clusters`  
 ### Info
 `Reads clusters from a file`  
-## 0x14: Write to File  
+## 0x16: Write to File  
 ### Expects
-`AH     0x14`  
+`AH     0x16`  
 `BX     Opened file ID`  
 `CX     Bytes to write`  
 `ES:SI  Pointer to buffer`  
@@ -203,68 +203,68 @@ Nothing
 `Nothing`  
 ### Info
 `Writes clusters to a file`  
-## 0x15: Delete File  
+## 0x17: Delete File  
 ### Expects
-`AH     0x15`  
+`AH     0x17`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `Nothing`  
 ### Info
 `Deletes a file`  
-## 0x16: Move File  
+## 0x18: Move File  
 ### Expects
-`AH     0x16`  
+`AH     0x18`  
 `ES:SI  Pointer to filename`  
 `DS:DI  Pointer to directory path to move file to`  
 ### Returns
 `Nothing`  
 ### Info
 `Moves a file from one location to another`  
-## 0x17: Copy File  
+## 0x19: Copy File  
 ### Expects
-`AH     0x17`  
+`AH     0x19`  
 `ES:SI  Pointer to filename`  
 `DS:DI  Pointer to directory path to copy file to`  
 ### Returns
 `Nothing`  
 ### Info
 `Copies a file from one location to another`  
-## 0x18: Get File Attributes  
+## 0x1a: Get File Attributes  
 ### Expects
-`AH     0x18`  
+`AH     0x1a`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `AL     Attributes`  
 ### Info
 `Returns the attributes of a file`  
-## 0x19: Set File Attributes  
+## 0x1b: Set File Attributes  
 ### Expects
-`AH     0x19`  
+`AH     0x1b`  
 `AL     New attributes`  
 `ES:SI  Pointer to filename`  
 ### Returns
 ### Info
 `Sets the attributes of a file`  
-## 0x1a: Rename File  
+## 0x1c: Rename File  
 ### Expects
-`AH     0x1a`  
+`AH     0x1c`  
 `ES:SI  Pointer to filename`  
 `DS:DI  Pointer to new filename`  
 ### Returns
 `Nothing`  
 ### Info
 `Renames a file`  
-## 0x1b: Get File Size  
+## 0x1d: Get File Size  
 ### Expects
-`AH     0x1b`  
+`AH     0x1d`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `DX:AX  Size of file`  
 ### Info
 `Returns the size of a file`  
-## 0x1c: Get File Creation Time and Date
+## 0x1e: Get File Creation Time and Date
 ### Expects
-`AH     0x1c`  
+`AH     0x1e`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `AH     Hour`  
@@ -276,9 +276,9 @@ Nothing
 `DL     Year`  
 ### Info
 `Returns the creation date and time of a file`  
-## 0x1d: Get File Modification Time and Date
+## 0x1f: Get File Modification Time and Date
 ### Expects
-`AH     0x1d`  
+`AH     0x1f`  
 `ES:SI  Pointer to filename`  
 ### Returns
 `AH     Hour`  
