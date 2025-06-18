@@ -160,21 +160,44 @@ To call these functions, put the function number in AH, put the parameters in th
 `Nothing`  
 ### Info
 `Closes a file`  
-## 0x13: Read Clusters From File  
+## 0x13: Get File Pointer  
 ### Expects
 `AH     0x13`  
 `BX     Opened file ID`  
-`CX     Clusters to read`  
+### Returns
+`AX     File pointer`  
+### Info
+`Gets the file pointer of a file`  
+## 0x14: Set File Pointer  
+### Expects
+`AH     0x14`  
+`AL     Subfunction`  
+`BX     Opened file ID`  
+`CX     New file pointer`  
+### Returns
+Nothing
+### Info
+`Gets the file pointer of a file. Subfunctions:`  
+`AL     Subfunction`  
+`0x00   Set pointer to start of file + CX`  
+`0x01   Set pointer to current location + CX`  
+`0x02   Set pointer to current location - CX`  
+`0x03   Set pointer to end of file - CX`  
+## 0x13: Read From File  
+### Expects
+`AH     0x13`  
+`BX     Opened file ID`  
+`CX     Bytes to read`  
 `ES:SI  Pointer to buffer`  
 ### Returns
 `ES:SI  Pointer to clusters`  
 ### Info
 `Reads clusters from a file`  
-## 0x14: Write Clusters to File  
+## 0x14: Write to File  
 ### Expects
 `AH     0x14`  
 `BX     Opened file ID`  
-`CX     Clusters to write`  
+`CX     Bytes to write`  
 `ES:SI  Pointer to buffer`  
 ### Returns
 `Nothing`  
