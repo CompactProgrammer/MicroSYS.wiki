@@ -190,9 +190,9 @@ Nothing
 `CX     Bytes to read`  
 `ES:SI  Pointer to buffer`  
 ### Returns
-`ES:SI  Pointer to clusters`  
+`ES:SI  Pointer to data`  
 ### Info
-`Reads clusters from a file`  
+`Reads bytes from a file`  
 ## 0x16: Write to File  
 ### Expects
 `AH     0x16`  
@@ -202,7 +202,7 @@ Nothing
 ### Returns
 `Nothing`  
 ### Info
-`Writes clusters to a file`  
+`Writes bytes to a file`  
 ## 0x17: Delete File  
 ### Expects
 `AH     0x17`  
