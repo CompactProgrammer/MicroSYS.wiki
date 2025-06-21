@@ -177,7 +177,7 @@ To call these functions, put the function number in AH, put the parameters in th
 ### Returns
 Nothing
 ### Info
-`Gets the file pointer of a file. Subfunctions:`  
+`Sets the file pointer of a file. Subfunctions:`  
 `AL     Subfunction`  
 `0x00   Set pointer to start of file + CX`  
 `0x01   Set pointer to current location + CX`  
