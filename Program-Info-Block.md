@@ -8,6 +8,7 @@ The program info block is used to store the information and state of a program. 
 `0x0006 16   Opened file table`  
 `0x0016 2    Relocatable segment`  
 `0x0018 2    Exit code of child program`  
-`0x001a 102  Reserved`  
+`0x001a 2    Return segment of parent program`  
+`0x001c 100  Reserved`  
 `0x0080 1    Length of command line arguments`  
 `0x0081 127  Command line arguments`  
