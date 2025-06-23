@@ -2,14 +2,18 @@ This is a list of functions built in to the system.
 
 To call these functions, put the function number in AH, put the parameters in the registers, and call `INT 0x40`.
 
-## 0x00: Terminate  
+## 0x00: Terminate/Return to Parent Program  
 ### Expects
 `AH     0x00`  
+`AL     Subfunction`  
 `BX     Exit code`  
 ### Returns
 `Nothing`  
 ### Info
-`Terminates the current running program and returns to the parent program`  
+`Terminates the current running program and returns to the parent program. Below are the valid values of AL:`  
+`AL   Subfunction`  
+`0x00 Terminate`  
+`0x01 Return to parent program`  
 ## 0x01: Get Default Disk  
 ### Expects
 `AH     0x01`  
