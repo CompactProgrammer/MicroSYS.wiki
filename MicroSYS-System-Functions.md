@@ -93,12 +93,16 @@ To call these functions, put the function number in AH, put the parameters in th
 ## 0x0a: Allocate Memory  
 ### Expects
 `AH     0x0a`  
-`BX     Starting segment of allocation`  
+`AL     Subfunction`  
+`BX     Starting segment of allocation (if AL = 0x00)`  
 `CX     Size of allocation (in 16-byte paragraphs)`  
 ### Returns
 `Nothing`  
 ### Info
-`Allocates memory`  
+`Allocates memory. Below are valid values of AL:`  
+`AL   Subfunction`  
+`0x00 Allocate a specific location`  
+`0x01 Allocate first location with enough space`  
 ## 0x0b: Free Memory  
 ### Expects
 `AH     0x0b`  
