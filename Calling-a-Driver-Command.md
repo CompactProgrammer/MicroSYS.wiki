@@ -1,8 +1,8 @@
 To call a device driver function, you must:
 1. Fill out the call header
-2. Set DS:SI to a pointer to the call header
+2. Set `DS:SI` to a pointer to the call header
 3. Call `INT 0x4f`
-4. DS:SI will be a pointer to the return header
+4. `DS:SI` will be a pointer to the return header
 
 ## Call Header
 `Offset Size Contents`  
