@@ -8,9 +8,9 @@ The FSINFO block is a structure designed to provide information about the filesy
 `0x0005 1    Sectors per cluster`  
 `0x0006 4    Sectors in filesystem`  
 `0x000a 4    Sectors before filesystem`  
-`0x000e 17   Reserved for future use`  
-`0x001f 1    Length of volume label`  
-`0x0020 ...  Volume label`  
+`0x000e 1    Reserved`  
+`0x000f 1    Length of volume label`  
+`0x0010 ...  Volume label`  
 `...    1    Length of filesystem specific info`  
 `...    ...  Filesystem specific info`  
 
