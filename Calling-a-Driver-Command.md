@@ -8,9 +8,7 @@ This is the state that the registers should be in when calling a command.
 `Reg   Contents`  
 `AH    Command`  
 `AL    Character to send (character devices)`  
-`BX    Driver ID (character devices, all spaces if drive device)`  
-`CX    Specific to command, check the command for what CX should be`  
-`DX    Specific to command`  
+`BX    Driver ID (character devices, if drive device then set first byte to the drive number)`  
 `DS:SI Pointer to buffer (drive devices & I/O control)`  
 
 ## Registers on Return
@@ -18,9 +16,6 @@ This is be the state that the registers should be in on return.
 `Reg   Contents`  
 `AH    Error code`  
 `AL    Returned character (character devices)`  
-`BX    Specific to command`  
-`CX    Specific to command`  
-`DX    Specific to command`  
 `DS:SI Pointer to buffer (drive devices & I/O control)`  
 
 ## Pointer To Buffer
