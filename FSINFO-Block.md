@@ -8,8 +8,7 @@ The FSINFO block is a structure designed to provide information about the filesy
 `0x0005 1    Sectors per cluster`  
 `0x0006 4    Sectors in filesystem`  
 `0x000a 4    Sectors before filesystem`  
-`0x000e 2    FAT32 version number`  
-`0x0010 15   Reserved for future use`  
+`0x000e 17   Reserved for future use`  
 `0x001f 1    Length of volume label`  
 `0x0020 ...  Volume label`  
 `...    1    Length of filesystem specific info`  
@@ -18,7 +17,7 @@ The FSINFO block is a structure designed to provide information about the filesy
 ## Filesystem Specific Info
 This contains information that is specific to one filesystem.
 ### FAT
-The length of the filesystem specific info for FAT is 13.  
+The length of the filesystem specific info for FAT is 15.  
 `Offset Size Contents`  
 `0x0000 1    FAT type (allowed values are 12, 16, 32, and 255, type 255 is exFAT)`  
 `0x0001 2    Number of reserved sectors`  
@@ -27,6 +26,7 @@ The length of the filesystem specific info for FAT is 13.
 `0x0006 1    Media descriptor`  
 `0x0007 2    Sectors per FAT`  
 `0x0009 4    Volume serial number`  
+`0x000d 2    FAT32 version number`  
 ### ISO 9660
 The length of the filesystem specific info for ISO 9660 is 20.  
 `Offset Size Contents`  
