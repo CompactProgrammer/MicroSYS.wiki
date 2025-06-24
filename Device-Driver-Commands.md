@@ -18,7 +18,13 @@ This is a list of all the commands that a device driver has.
 `0x000e  Opened file (drive only)`  
 `0x000f  Closed file (drive only)`  
 
-## Initialize
+## 0x0000: Initialize
 ### Expects
+Nothing
 ### Returns
+Nothing
 ### Info
+Initializes the driver and is used only once
+
+## 0x0001: Check For Media
+### Expects
