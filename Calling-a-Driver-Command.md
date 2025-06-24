@@ -1,22 +1,23 @@
 To call a device driver function, you must:
-1. Fill out the registers how they should be on calling a command.
-2. Call `INT 0x4f`
-3. The registers should be how they are on return.
+1. Fill out the call header
+2. Set DS:SI to a pointer to the call header
+3. Call `INT 0x4f`
+4. DS:SI will be a pointer to the return header
 
-## Registers on Call
-This is the state that the registers should be in when calling a command.  
-`Reg   Contents`  
-`AH    Command`  
-`AL    Character to send (character devices)`  
-`BX    Driver ID (character devices, if drive device then set first byte to the drive number)`  
-`DS:SI Pointer to buffer (drive devices & I/O control)`  
+## Call Header
+`Offset Size Contents`  
+`0x0000 1    Length of header`  
+`0x0001 2    Command`  
+`0x0003 1    Drive number (drive devices, set to 0x00 for character devices)`  
+`0x0004 8    Driver ID (character devices, set to all spaces for drive devices)`  
+`0x000c 1    Length of parameter section`  
+`0x000d ...  Parameter section`  
 
-## Registers on Return
-This is be the state that the registers should be in on return.  
-`Reg   Contents`  
-`AH    Error code`  
-`AL    Returned character (character devices)`  
-`DS:SI Pointer to buffer (drive devices & I/O control)`  
-
-## Pointer To Buffer
-If the pointer to the buffer isn't needed for a command (example: check for media), you won't need the buffer.
+## Return Header
+`Offset Size Contents`  
+`0x0000 1    Length of header`  
+`0x0001 2    Error code`  
+`0x0003 1    Drive number (drive devices, set to 0x00 for character devices)`  
+`0x0004 8    Driver ID (character devices, set to all spaces for drive devices)`  
+`0x000c 1    Length of returned data section`  
+`0x000d ...  Returned data section`  
