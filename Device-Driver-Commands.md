@@ -3,7 +3,7 @@ This is a list of all the commands that a device driver has.
 `Word    Command`  
 `0x0000  Initialize (only called when the driver is loaded)`  
 `0x0001  Check for media (drive only)`  
-`0x0002  Reserved`  
+`0x0002  Seek (if supported)`  
 `0x0003  Build FSINFO block (drive only)`  
 `0x0004  Input/read`  
 `0x0005  No-wait input (character only)`  
@@ -17,3 +17,25 @@ This is a list of all the commands that a device driver has.
 `0x000d  Control output (if supported)`  
 `0x000e  Opened file (drive only)`  
 `0x000f  Closed file (drive only)`  
+
+## 0x0000: Initialize
+Initializes the device(s). Error code is `0x09` on failure.
+## 0x0001: Check For Media
+Checks if there's any media in the drive. Error code is `0x03` if no media was found.
+## 0x0002: Seek
+Sets the byte or sector to read and write at.
+## 0x0003: Build FSINFO Block
+Returns information about the filesystem of a drive. See [FSINFO block](https://github.com/CompactProgrammer/MicroSYS/wiki/FSINFO-Block) for the structure.
+## 0x0004: Input/Read
+Returns data from the device. Character devices should return one byte, and drive devices should return multiple bytes, depending on the size of a sector and how many sectors to read.
+## 0x0005: No-Wait Input
+Returns data from the device without waiting. If there's no data to return, an error is returned.
+## 0x0006: Get Input Status
+Returns a byte containing information about the status of the device. Below is the status byte:
+`Bit Contents`  
+`0   Device ready to receive data`  
+`1   Device ready to send data`  
+`2-7 Reserved`  
+## 0x0007: Flush Input Buffer
+Empties the input buffer.
+## 0x0008: 
