@@ -17,7 +17,7 @@ The device driver header starts at the beginning of the file.
 `2    Supports reading`  
 `3    Supports writing`  
 `4    Supports verify`  
-`5    Reserved`  
+`5    Supports seek`  
 `6    Reserved`  
 `7    Built into kernel (only drivers built into the kernel should have this set)`  
 ## To Make a Driver
