@@ -27,7 +27,13 @@ Sets the byte or sector to read and write at.
 ## 0x0003: Build FSINFO Block
 Returns information about the filesystem of a drive. See [FSINFO block](https://github.com/CompactProgrammer/MicroSYS/wiki/FSINFO-Block) for the structure.
 ## 0x0004: Input/Read
-Returns data from the device. Character devices should receive one byte, and drive devices should receive multiple bytes, depending on the size of a sector and how many sectors to read.
+Returns data from the device. Character devices should receive one byte, and drive devices should receive multiple bytes, depending on the size of a sector and how many sectors to read. If the driver controls a drive device, below is how the parameter section should be:  
+`Offset Size Contents`  
+`0x0000 2    Sectors to read`  
+`0x0002 2    Starting sector`  
+`0x0004 2    Segment of buffer`  
+`0x0006 2    Offset of buffer`  
+`0x0008 1    Drive device select`  
 ## 0x0005: No-Wait Input
 Returns data from the device without waiting. If there's no data to return, an error is returned.
 ## 0x0006: Get Input Status
@@ -37,7 +43,13 @@ Empties the input buffer.
 ## 0x0008: Control Input
 Sends a driver specific command, like setting the baud rate for a serial port.
 ## 0x0009: Output/Write
-Sends data to the device. Character devices should return one byte, and drive devices should return multiple bytes, depending on the size of a sector and how many sectors to read.
+Sends data to the device. Character devices should return one byte, and drive devices should return multiple bytes, depending on the size of a sector and how many sectors to read. If the driver controls a drive device, below is how the parameter section should be:  
+`Offset Size Contents`  
+`0x0000 2    Sectors to write`  
+`0x0002 2    Starting sector`  
+`0x0004 2    Segment of buffer`  
+`0x0006 2    Offset of buffer`  
+`0x0008 1    Drive device select`  
 ## 0x000a: Output/Write With Verify
 Sends data to the device and verifies it.
 ## 0x000b: Get Output Status
@@ -47,6 +59,14 @@ Empties the output buffer.
 ## 0x000d: Control Output
 Returns the output of a driver specific command, like sending the echo byte of a keyboard.
 ## 0x000e: Opened File
-Tells the driver that a file on the drive was opened.
+Tells the driver that a file on a drive device the driver controls was opened. Below is the parameter section:  
+`Offset Size Contents`  
+`0x0000 1    Drive device select`  
+`0x0001 2    Length of filename`  
+`0x0003 ...  Filename`  
 ## 0x000e: Closed File
-Tells the driver that a file on the drive was closed.
+Tells the driver that a file on a drive device the driver controls was closed. Below is the parameter section:  
+`Offset Size Contents`  
+`0x0000 1    Drive device select`  
+`0x0001 2    Length of filename`  
+`0x0003 ...  Filename`  
