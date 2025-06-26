@@ -9,7 +9,7 @@ This is a list of all the commands that a device driver has.
 `0x0005  No-wait input (character only)`  
 `0x0006  Get input status`  
 `0x0007  Flush input buffer (character only)`  
-`0x0008  Control I/O (if supported)`  
+`0x0008  Reserved`  
 `0x0009  Output/write`  
 `0x000a  Output/write with verify (if supported)`  
 `0x000b  Get output status`  
@@ -17,6 +17,7 @@ This is a list of all the commands that a device driver has.
 `0x000d  Detect media change (drive only)`  
 `0x000e  Opened file (drive only)`  
 `0x000f  Closed file (drive only)`  
+`0xff..  Driver specific commands (up to 256 driver specific commands)`  
 
 ## 0x0000: Initialize
 Initializes the device(s). Error code is `0x09` on failure.
@@ -40,8 +41,6 @@ Returns data from the device without waiting. If there's no data to return, an e
 Checks if the device is ready to receive data. If not, error `0x05` is returned.
 ## 0x0007: Flush Input Buffer
 Empties the input buffer.
-## 0x0008: Control I/O
-Sends a driver specific command, like setting the baud rate for a serial port. Can also return data.
 ## 0x0009: Output/Write
 Sends data to the device. Character devices should return one byte, and drive devices should return multiple bytes, depending on the size of a sector and how many sectors to read. If the driver controls a drive device, below is how the parameter section should be:  
 `Offset Size Contents`  
