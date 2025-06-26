@@ -21,7 +21,9 @@ This is a list of all the commands that a device driver has.
 ## 0x0000: Initialize
 Initializes the device(s). Error code is `0x09` on failure.
 ## 0x0001: Check For Media
-Checks if there's any media in the drive. Error code is `0x03` if no media was found.
+Checks if there's any media in the drive. Error code is `0x03` if no media was found. Below is the parameter table:
+`Offset Size Contents`  
+`0x0000 1    0 = no media, 1 = media found, 2 = media changed since last check`  
 ## 0x0002: Seek
 Sets the byte or sector to read and write at.
 ## 0x0003: Build FSINFO Block
