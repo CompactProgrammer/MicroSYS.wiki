@@ -12,13 +12,12 @@ The device driver header starts at the beginning of the file.
 `0x0c   8    Driver ID (ASCII string padded with spaces used by character devices, set to all spaces for drive devices)`
 ### Driver Flags
 `Bit  Flag`  
-`0    Supports control I/O`  
-`1    Removable media (only applies to drive devices)`  
-`2    Supports reading`  
-`3    Supports writing`  
-`4    Supports verify`  
-`5    Supports seek`  
-`6    Reserved`  
+`0    Removable media (only applies to drive devices)`  
+`1    Supports reading`  
+`2    Supports writing`  
+`3    Supports verify`  
+`4    Supports seek`  
+`5-6  Reserved`  
 `7    Built into kernel (only drivers built into the kernel should have this set)`  
 ## To Make a Driver
 * Create a file with the .SYS extension
