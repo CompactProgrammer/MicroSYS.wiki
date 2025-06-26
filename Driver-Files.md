@@ -13,11 +13,9 @@ The device driver header starts at the beginning of the file.
 ### Driver Flags
 `Bit  Flag`  
 `0    Removable media (only applies to drive devices)`  
-`1    Supports reading`  
-`2    Supports writing`  
-`3    Supports verify`  
-`4    Supports seek`  
-`5-6  Reserved`  
+`1    Supports verify`  
+`2    Supports seek`  
+`3-6  Reserved`  
 `7    Built into kernel (only drivers built into the kernel should have this set)`  
 ## To Make a Driver
 * Create a file with the .SYS extension
