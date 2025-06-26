@@ -43,3 +43,10 @@ Sends data to the device and verifies it.
 ## 0x000b: Get Output Status
 Checks if the device is ready to send data. If not, an error is returned.
 ## 0x000c: Flush Output Buffer
+Empties the output buffer.
+## 0x000d: Control Output
+Returns the output of a driver specific command, like sending the echo byte of a keyboard.
+## 0x000e: Opened File
+Tells the driver that a file on the drive was opened.
+## 0x000e: Closed File
+Tells the driver that a file on the drive was closed.
