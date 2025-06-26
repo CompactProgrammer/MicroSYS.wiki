@@ -9,12 +9,12 @@ This is a list of all the commands that a device driver has.
 `0x0005  No-wait input (character only)`  
 `0x0006  Get input status`  
 `0x0007  Flush input buffer (character only)`  
-`0x0008  Control input (if supported)`  
+`0x0008  Control I/O (if supported)`  
 `0x0009  Output/write`  
 `0x000a  Output/write with verify (if supported)`  
 `0x000b  Get output status`  
 `0x000c  Flush output buffer (character only)`  
-`0x000d  Control output (if supported)`  
+`0x000d  Detect media change (drive only)`  
 `0x000e  Opened file (drive only)`  
 `0x000f  Closed file (drive only)`  
 
@@ -40,8 +40,8 @@ Returns data from the device without waiting. If there's no data to return, an e
 Checks if the device is ready to receive data. If not, error `0x05` is returned.
 ## 0x0007: Flush Input Buffer
 Empties the input buffer.
-## 0x0008: Control Input
-Sends a driver specific command, like setting the baud rate for a serial port.
+## 0x0008: Control I/O
+Sends a driver specific command, like setting the baud rate for a serial port. Can also return data.
 ## 0x0009: Output/Write
 Sends data to the device. Character devices should return one byte, and drive devices should return multiple bytes, depending on the size of a sector and how many sectors to read. If the driver controls a drive device, below is how the parameter section should be:  
 `Offset Size Contents`  
@@ -56,8 +56,10 @@ Sends data to the device and verifies it.
 Checks if the device is ready to send data. If not, error `0x06` is returned.
 ## 0x000c: Flush Output Buffer
 Empties the output buffer.
-## 0x000d: Control Output
-Returns the output of a driver specific command, like sending the echo byte of a keyboard.
+## 0x000d: Detect Media Change
+Detects if the media in a removable drive has been changed. Below is the returned data:  
+`Offset Size Contents`  
+`0x0000 1    0 = Media not changed, 1 = media changed`  
 ## 0x000e: Opened File
 Tells the driver that a file on a drive device the driver controls was opened. Below is the parameter section:  
 `Offset Size Contents`  
