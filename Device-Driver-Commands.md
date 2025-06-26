@@ -7,12 +7,12 @@ This is a list of all the commands that a device driver has.
 `0x0003  Build FSINFO block (drive only)`  
 `0x0004  Input/read`  
 `0x0005  No-wait input (character only)`  
-`0x0006  Get input status (character only)`  
+`0x0006  Get input status`  
 `0x0007  Flush input buffer (character only)`  
 `0x0008  Control input (if supported)`  
 `0x0009  Output/write`  
 `0x000a  Output/write with verify (if supported)`  
-`0x000b  Get output status (character only)`  
+`0x000b  Get output status`  
 `0x000c  Flush output buffer (character only)`  
 `0x000d  Control output (if supported)`  
 `0x000e  Opened file (drive only)`  
@@ -25,7 +25,7 @@ Checks if there's any media in the drive. Error code is `0x03` if no media was f
 ## 0x0002: Seek
 Sets the byte or sector to read and write at.
 ## 0x0003: Build FSINFO Block
-Returns information about the filesystem of a drive. See [FSINFO block](https://github.com/CompactProgrammer/MicroSYS/wiki/FSINFO-Block) for the structure.
+Returns information about the filesystem of a drive. See [FSINFO block](https://github.com/CompactProgrammer/MicroSYS/wiki/FSINFO-Block) for the structure. Error code is `0x08` on failure.
 ## 0x0004: Input/Read
 Returns data from the device. Character devices should receive one byte, and drive devices should receive multiple bytes, depending on the size of a sector and how many sectors to read. If the driver controls a drive device, below is how the parameter section should be:  
 `Offset Size Contents`  
@@ -37,7 +37,7 @@ Returns data from the device. Character devices should receive one byte, and dri
 ## 0x0005: No-Wait Input
 Returns data from the device without waiting. If there's no data to return, an error is returned.
 ## 0x0006: Get Input Status
-Checks if the device is ready to receive data. If not, an error is returned.
+Checks if the device is ready to receive data. If not, error `0x05` is returned.
 ## 0x0007: Flush Input Buffer
 Empties the input buffer.
 ## 0x0008: Control Input
@@ -53,7 +53,7 @@ Sends data to the device. Character devices should return one byte, and drive de
 ## 0x000a: Output/Write With Verify
 Sends data to the device and verifies it.
 ## 0x000b: Get Output Status
-Checks if the device is ready to send data. If not, an error is returned.
+Checks if the device is ready to send data. If not, error `0x06` is returned.
 ## 0x000c: Flush Output Buffer
 Empties the output buffer.
 ## 0x000d: Control Output
