@@ -27,15 +27,19 @@ Sets the byte or sector to read and write at.
 ## 0x0003: Build FSINFO Block
 Returns information about the filesystem of a drive. See [FSINFO block](https://github.com/CompactProgrammer/MicroSYS/wiki/FSINFO-Block) for the structure.
 ## 0x0004: Input/Read
-Returns data from the device. Character devices should return one byte, and drive devices should return multiple bytes, depending on the size of a sector and how many sectors to read.
+Returns data from the device. Character devices should receive one byte, and drive devices should receive multiple bytes, depending on the size of a sector and how many sectors to read.
 ## 0x0005: No-Wait Input
 Returns data from the device without waiting. If there's no data to return, an error is returned.
 ## 0x0006: Get Input Status
-Returns a byte containing information about the status of the device. Below is the status byte:
-`Bit Contents`  
-`0   Device ready to receive data`  
-`1   Device ready to send data`  
-`2-7 Reserved`  
+Checks if the device is ready to receive data. If not, an error is returned.
 ## 0x0007: Flush Input Buffer
 Empties the input buffer.
-## 0x0008: 
+## 0x0008: Control Input
+Sends a driver specific command, like setting the baud rate for a serial port.
+## 0x0009: Output/Write
+Sends data to the device. Character devices should return one byte, and drive devices should return multiple bytes, depending on the size of a sector and how many sectors to read.
+## 0x000a: Output/Write With Verify
+Sends data to the device and verifies it.
+## 0x000b: Get Output Status
+Checks if the device is ready to send data. If not, an error is returned.
+## 0x000c: Flush Output Buffer
