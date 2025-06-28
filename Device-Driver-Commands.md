@@ -37,7 +37,7 @@ Returns data from the device. Character devices should receive one byte, and dri
 ## 0x0005: No-Wait Input
 Returns data from the device without waiting. If there's no data to return, an error is returned.
 ## 0x0006: Get Input Status
-Checks if the device is ready to receive data. If not, error `0x05` is returned.
+Checks if the device is ready to send data. If not, error `0x05` is returned.
 ## 0x0007: Flush Input Buffer
 Empties the input buffer.
 ## 0x0008: Output/Write
@@ -51,7 +51,7 @@ Sends data to the device. Character devices should return one byte, and drive de
 ## 0x0009: Output/Write With Verify
 Sends data to the device and verifies it.
 ## 0x000a: Get Output Status
-Checks if the device is ready to send data. If not, error `0x06` is returned.
+Checks if the device is ready to receive data. If not, error `0x06` is returned.
 ## 0x000b: Flush Output Buffer
 Empties the output buffer.
 ## 0x000c: Detect Media Change
