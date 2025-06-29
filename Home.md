@@ -8,8 +8,8 @@ This wiki is a reference tool for programmers that includes facts, topics, data 
 * Supports multiple filesystems
 
 ## Minimum Requirements
-* Processor: Intel 186 or compatible
-* Memory: 128K (320K recommended)
+* Processor: Intel 286 or compatible
+* Memory: 256K (320K recommended)
 * Storage: CD-ROM drive
 * Video: EGA or compatible
 
