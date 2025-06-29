@@ -13,5 +13,5 @@ When MicroSYS starts up, it looks in the MICROSYS directory for this file.
 `MAXFILES 10`  
 `STACK 2048`  
 `SHELL DIR\SHELL.APP`  
-`DRIVER 00\DRIVER1.SYS`  
-`DRIVER 00\DRIVER2.SYS`  
+`DRIVER 00]DRIVER1.SYS`  
+`DRIVER 00]STUFF\DRIVER2.SYS`  
