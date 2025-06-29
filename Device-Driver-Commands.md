@@ -23,33 +23,36 @@ Initializes the device(s). Error code is `0x09` on failure.
 ## 0x0001: Check For Media
 Checks if there's any media in the drive. Error code is `0x03` if no media was found.
 ## 0x0002: Seek
-Sets the byte or sector to read and write at.
+Sets the byte or sector to read and write at. Below is how the parameter section should be:  
+`Offset Size Contents`  
+`0x0000 4    Byte/sector to seek`  
 ## 0x0003: Build FSINFO Block
 Returns information about the filesystem of a drive. See [FSINFO block](https://github.com/CompactProgrammer/MicroSYS/wiki/FSINFO-Block) for the structure. Error code is `0x08` on failure.
 ## 0x0004: Input/Read
 Returns data from the device. Character devices should receive one byte, and drive devices should receive multiple bytes, depending on the size of a sector and how many sectors to read. If the driver controls a drive device, below is how the parameter section should be:  
 `Offset Size Contents`  
 `0x0000 2    Sectors to read`  
-`0x0002 2    Starting sector`  
-`0x0004 2    Segment of buffer`  
-`0x0006 2    Offset of buffer`  
-`0x0008 1    Drive device select`  
+`0x0002 2    Segment of buffer`  
+`0x0004 2    Offset of buffer`  
+`0x0006 1    Drive device select`  
 ## 0x0005: No-Wait Input
-Returns data from the device without waiting. If there's no data to return, an error is returned.
+Returns data from the device without waiting. If there's no data to return, error `0x05` is returned.
 ## 0x0006: Get Input Status
 Checks if the device is ready to send data. If not, error `0x05` is returned.
 ## 0x0007: Flush Input Buffer
 Empties the input buffer.
 ## 0x0008: Output/Write
-Sends data to the device. Character devices should return one byte, and drive devices should return multiple bytes, depending on the size of a sector and how many sectors to read. If the driver controls a drive device, below is how the parameter section should be:  
+Sends data to the device. If the driver controls a character device, below is how the parameter section should be:  
+`Offset Size Contents`  
+`0x0000 ...  Data to transfer (size of data is the length of the parameter section)`  
+If it controls a drive device, below is how the parameter section should be:  
 `Offset Size Contents`  
 `0x0000 2    Sectors to write`  
-`0x0002 2    Starting sector`  
-`0x0004 2    Segment of buffer`  
-`0x0006 2    Offset of buffer`  
-`0x0008 1    Drive device select`  
+`0x0002 2    Segment of buffer`  
+`0x0004 2    Offset of buffer`  
+`0x0006 1    Drive device select`  
 ## 0x0009: Output/Write With Verify
-Sends data to the device and verifies it.
+Sends data to the device and verifies it. The parameter section should be the same as the output/write operation.
 ## 0x000a: Get Output Status
 Checks if the device is ready to receive data. If not, error `0x06` is returned.
 ## 0x000b: Flush Output Buffer
