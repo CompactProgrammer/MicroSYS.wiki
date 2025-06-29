@@ -29,7 +29,10 @@ Sets the byte or sector to read and write at. Below is how the parameter section
 ## 0x0003: Build FSINFO Block
 Returns information about the filesystem of a drive. See [FSINFO block](https://github.com/CompactProgrammer/MicroSYS/wiki/FSINFO-Block) for the structure. Error code is `0x08` on failure.
 ## 0x0004: Input/Read
-Returns data from the device. Character devices should receive one byte, and drive devices should receive multiple bytes, depending on the size of a sector and how many sectors to read. If the driver controls a drive device, below is how the parameter section should be:  
+Returns data from the device. If the driver controls a character device, below is how the returned data section should be:  
+`Offset Size Contents`  
+`0x0000 ...  Data transferred (size of data is the length of the returned data section)`  
+If the driver controls a drive device, below is how the parameter section should be:  
 `Offset Size Contents`  
 `0x0000 2    Sectors to read`  
 `0x0002 2    Segment of buffer`  
