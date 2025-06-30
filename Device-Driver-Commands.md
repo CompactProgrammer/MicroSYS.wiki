@@ -26,7 +26,7 @@ Checks if there's any media in the drive. Error code is `0x03` if no media was f
 ## 0x0002: Seek
 Sets the byte or sector to read and write at. Below is how the parameter section should be:  
 `Offset Size Contents`  
-`0x0000 4    Byte/sector to seek`  
+`0x0000 2    Byte/sector to seek`  
 ## 0x0003: Build FSINFO Block
 Returns information about the filesystem of a drive. See [FSINFO block](https://github.com/CompactProgrammer/MicroSYS/wiki/FSINFO-Block) for the structure. Error code is `0x08` on failure.
 ## 0x0004: Input/Read
