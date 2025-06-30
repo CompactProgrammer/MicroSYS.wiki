@@ -77,3 +77,7 @@ Tells the driver that a file on a drive device the driver controls was closed. B
 `0x0000 1    Drive device select`  
 `0x0001 2    Length of filename`  
 `0x0003 ...  Filename`  
+## 0x000f: Check For Open Files
+Returns the number of files that are opened on a drive. Below is the returned data:  
+`Offset Size Contents`  
+`0x0000 1    Files opened`  
