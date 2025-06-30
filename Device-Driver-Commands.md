@@ -16,6 +16,7 @@ This is a list of all the commands that a device driver has.
 `0x000c  Detect media change (drive only)`  
 `0x000d  Opened file (drive only)`  
 `0x000e  Closed file (drive only)`  
+`0x000f  Check for open files (drive only)`  
 `0xff..  Driver specific commands (up to 256 driver specific commands)`  
 
 ## 0x0000: Initialize
