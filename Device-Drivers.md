@@ -1,4 +1,4 @@
-Device drivers help MicroSYS interface with devices like disk drives, serial ports, consoles, etc.
+Device drivers help MicroSYS interface with devices like disk drives, serial ports, file systems, etc.
 
 [Driver files](https://github.com/CompactProgrammer/MicroSYS/wiki/Driver-Files)  
 [Calling a command](https://github.com/CompactProgrammer/MicroSYS/wiki/Calling-a-Driver-Command)  
