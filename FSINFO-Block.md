@@ -5,7 +5,7 @@ The FSINFO block is a structure designed to provide information about the filesy
 `0x0000 2    Length of FSINFO block`  
 `0x0002 1    Filesystem ID (0x96 means ISO9660)`  
 `0x0003 2    Bytes per sector`  
-`0x0005 1    Sectors per cluster`  
+`0x0005 1    Sectors per cluster/block`  
 `0x0006 4    Sectors in filesystem`  
 `0x000a 4    Sectors before filesystem`  
 `0x000e 1    Reserved`  
