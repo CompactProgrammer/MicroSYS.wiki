@@ -22,4 +22,4 @@ The device driver header starts at the beginning of the file.
 * Add the driver signature and fill out the driver header
 * Make the load and execute routines
 ## Naming a Driver
-There is only one rule that names of drivers have to follow: the first character of the driver ID cannot be a space. There are two reasons for this. The first is because drive devices are detected by seeing if there's a space at the start of the ID, and the second is because the ID of character devices cannot have empty strings
+There is only one rule that names of drivers have to follow: the first character of the driver ID cannot be a space. There are two reasons for this. The first is because drive devices are detected by seeing if there's a space at the start of the ID, and the second is because the ID of character devices cannot have empty strings.
